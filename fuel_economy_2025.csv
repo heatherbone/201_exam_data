@@ -1,0 +1,1140 @@
+,manufacturer,model,transmission,city08,highway08,comb08,fuelCost08,VClass
+0,BMW,Z4 sDrive30i,Automatic (S8),25,33,28,2150,Two Seaters
+1,BMW,840i Coupe,Automatic (S8),21,29,24,2500,Subcompact Cars
+2,BMW,840i xDrive Coupe,Automatic (S8),21,29,24,2500,Subcompact Cars
+3,BMW,840i Convertible,Automatic (S8),21,29,24,2500,Subcompact Cars
+4,BMW,840i xDrive Convertible,Automatic (S8),21,29,24,2500,Subcompact Cars
+5,BMW,M850i xDrive Coupe,Automatic (S8),17,24,19,3150,Subcompact Cars
+6,BMW,M850i xDrive Convertible,Automatic (S8),17,24,19,3150,Subcompact Cars
+7,BMW,M8 Competition Coupe,Automatic (S8),15,22,17,3500,Subcompact Cars
+8,BMW,M8 Competition Convertible,Automatic (S8),15,22,17,3500,Subcompact Cars
+9,Genesis,G70 AWD,Automatic (S8),17,23,19,3150,Compact Cars
+10,Genesis,G70 RWD,Automatic (S8),17,25,20,3000,Compact Cars
+11,Lexus,UX 300h,Automatic (AV-S6),45,41,43,1050,Compact Cars
+12,Lexus,UX 300h AWD,Automatic (AV-S6),44,40,42,1100,Compact Cars
+13,Lexus,UX 300h,Automatic (variable gear ratios),45,41,43,1050,Compact Cars
+14,Lexus,UX 300h AWD,Automatic (variable gear ratios),44,40,42,1100,Compact Cars
+15,BMW,840i Gran Coupe,Automatic (S8),21,29,24,2500,Midsize Cars
+16,BMW,840i xDrive Gran Coupe,Automatic (S8),21,29,24,2500,Midsize Cars
+17,BMW,M850i xDrive Gran Coupe,Automatic (S8),17,24,19,3150,Midsize Cars
+18,BMW,Alpina B8 Gran Coupe,Automatic (S8),17,24,19,3150,Midsize Cars
+19,BMW,M8 Competition Gran Coupe,Automatic (S8),15,22,17,3500,Midsize Cars
+20,Kia,K5 AWD,Automatic (S8),24,33,27,1700,Large Cars
+21,Kia,K5,Automatic (S8),25,36,29,1550,Large Cars
+22,Kia,K5,Automatic (AM-S8),23,33,27,1700,Large Cars
+23,Chevrolet,Trax,Automatic 6-spd,28,32,30,1500,Small Station Wagons
+24,Ram,1500 2WD,Automatic 8-spd,18,25,21,2150,Standard Pickup Trucks 2WD
+25,Ram,1500 HFE 2WD,Automatic 8-spd,20,26,23,1950,Standard Pickup Trucks 2WD
+26,Ram,1500 4WD,Automatic 8-spd,17,24,19,2400,Standard Pickup Trucks 4WD
+27,Ram,1500 HO 4WD,Automatic 8-spd,15,21,17,3500,Standard Pickup Trucks 4WD
+28,Honda,Pilot FWD,Automatic (S10),19,27,22,2050,Small Sport Utility Vehicle 2WD
+29,Kia,Sorento Hybrid FWD,Automatic (AM-S6),36,36,36,1250,Small Sport Utility Vehicle 2WD
+30,Genesis,GV70 AWD,Automatic (S8),19,26,22,2700,Small Sport Utility Vehicle 4WD
+31,Jaguar,F-Pace,Automatic (S8),22,27,24,2500,Small Sport Utility Vehicle 4WD
+32,Jaguar,F-Pace SVR,Automatic (S8),15,21,17,3500,Small Sport Utility Vehicle 4WD
+33,Jaguar,F-Pace MHEV,Automatic (S8),19,25,21,2850,Small Sport Utility Vehicle 4WD
+34,Kia,Sorento Hybrid AWD,Automatic (AM-S6),34,34,34,1350,Small Sport Utility Vehicle 4WD
+35,Land Rover,Range Rover Velar,Automatic (S8),22,26,23,2600,Small Sport Utility Vehicle 4WD
+36,Land Rover,Range Rover Velar P340 MHEV,Automatic (S8),19,26,22,2700,Small Sport Utility Vehicle 4WD
+37,Land Rover,Range Rover Velar P400 MHEV,Automatic (S8),19,25,21,2850,Small Sport Utility Vehicle 4WD
+38,Subaru,Forester AWD,Automatic (AV-S8),26,33,29,1550,Small Sport Utility Vehicle 4WD
+39,Subaru,Forester Sport/Touring AWD,Automatic (AV-S8),25,32,28,1600,Small Sport Utility Vehicle 4WD
+40,BMW,X5 sDrive40i,Automatic (S8),23,27,25,2400,Standard Sport Utility Vehicle 2WD
+41,BMW,X5 xDrive40i,Automatic (S8),23,27,25,2400,Standard Sport Utility Vehicle 4WD
+42,BMW,X5 M60i xDrive,Automatic (S8),17,22,19,3150,Standard Sport Utility Vehicle 4WD
+43,BMW,X5 M Competition,Automatic (S8),13,18,15,4000,Standard Sport Utility Vehicle 4WD
+44,BMW,X6 xDrive40i,Automatic (S8),23,26,24,2500,Standard Sport Utility Vehicle 4WD
+45,BMW,X6 M60i xDrive,Automatic (S8),17,22,19,3150,Standard Sport Utility Vehicle 4WD
+46,BMW,X6 M Competition,Automatic (S8),13,18,15,4000,Standard Sport Utility Vehicle 4WD
+47,BMW,X7 M60i xDrive,Automatic (S8),16,20,18,3300,Standard Sport Utility Vehicle 4WD
+48,BMW,Alpina XB7,Automatic (S8),16,20,17,3500,Standard Sport Utility Vehicle 4WD
+49,Genesis,GV80 AWD,Automatic (S8),19,24,21,2850,Standard Sport Utility Vehicle 4WD
+50,Honda,Pilot AWD,Automatic (S10),19,25,21,2150,Standard Sport Utility Vehicle 4WD
+51,Honda,Pilot AWD Touring/Elite/Black,Automatic (S10),19,25,21,2150,Standard Sport Utility Vehicle 4WD
+52,Honda,Pilot AWD TrailSport,Automatic (S10),18,23,20,2250,Standard Sport Utility Vehicle 4WD
+53,BMW,Z4 M40i,Automatic (S8),23,29,25,2400,Two Seaters
+54,BMW,Z4 M40i,Manual 6-spd,19,26,22,2700,Two Seaters
+55,BMW,430i Coupe,Automatic (S8),28,36,31,1950,Subcompact Cars
+56,BMW,430i xDrive Coupe,Automatic (S8),27,34,30,2000,Subcompact Cars
+57,BMW,430i Convertible,Automatic (S8),27,35,30,2000,Subcompact Cars
+58,BMW,430i xDrive Convertible,Automatic (S8),24,33,28,2150,Subcompact Cars
+59,BMW,M440i Coupe,Automatic (S8),27,34,30,2000,Subcompact Cars
+60,BMW,M440i xDrive Coupe,Automatic (S8),26,33,29,2050,Subcompact Cars
+61,BMW,M440i Convertible,Automatic (S8),27,33,29,2050,Subcompact Cars
+62,BMW,M440i xDrive Convertible,Automatic (S8),25,32,28,2150,Subcompact Cars
+63,BMW,M4 Coupe,Manual 6-spd,16,23,19,3150,Subcompact Cars
+64,BMW,M4 Competition Coupe,Automatic (S8),16,23,19,3150,Subcompact Cars
+65,BMW,M4 Competition M xDrive Coupe,Automatic (S8),16,23,18,3300,Subcompact Cars
+66,BMW,M4 Competition M xDrive Convertible,Automatic (S8),16,22,18,3300,Subcompact Cars
+67,MINI,Cooper S Hardtop 2 door,Automatic (AM-S7),28,39,32,1850,Subcompact Cars
+68,Subaru,Legacy AWD,Automatic (AV-S8),27,35,30,1500,Midsize Cars
+69,Buick,Envista,Automatic 6-spd,28,32,30,1500,Small Station Wagons
+70,Honda,HR-V AWD,Automatic (variable gear ratios),25,30,27,1700,Small Station Wagons
+71,Honda,HR-V FWD,Automatic (variable gear ratios),26,32,28,1600,Small Station Wagons
+72,Kia,Carnival,Automatic (S8),18,26,21,2150,Minivan - 2WD
+73,Buick,Encore GX FWD,Automatic (variable gear ratios),29,31,30,1500,Small Sport Utility Vehicle 2WD
+74,Chevrolet,Trailblazer FWD,Automatic (variable gear ratios),29,33,31,1450,Small Sport Utility Vehicle 2WD
+75,Hyundai,Tucson FWD,Automatic (S8),25,33,28,1600,Small Sport Utility Vehicle 2WD
+76,Lexus,NX 250,Automatic (S8),26,33,28,1600,Small Sport Utility Vehicle 2WD
+77,Buick,Encore GX AWD,Automatic 9-spd,26,28,27,1700,Small Sport Utility Vehicle 4WD
+78,Chevrolet,Trailblazer AWD,Automatic 9-spd,26,29,27,1700,Small Sport Utility Vehicle 4WD
+79,Hyundai,Tucson AWD,Automatic (S8),24,30,26,1750,Small Sport Utility Vehicle 4WD
+80,Lexus,NX 250 AWD,Automatic (S8),25,32,28,1600,Small Sport Utility Vehicle 4WD
+81,Lexus,NX 350h AWD,Automatic (AV-S6),41,37,39,1550,Small Sport Utility Vehicle 4WD
+82,Lexus,NX 350 AWD,Automatic (S8),21,28,24,2500,Small Sport Utility Vehicle 4WD
+83,Lexus,NX 350 AWD F Sport,Automatic (S8),21,28,24,2500,Small Sport Utility Vehicle 4WD
+84,MINI,Countryman S All4,Automatic (AM-S7),24,32,27,2200,Small Sport Utility Vehicle 4WD
+85,MINI,JCW Countryman All4,Automatic (AM-S7),23,30,26,2300,Small Sport Utility Vehicle 4WD
+86,Subaru,Outback AWD,Automatic (AV-S8),26,32,28,1600,Small Sport Utility Vehicle 4WD
+87,Subaru,Outback Wilderness AWD,Automatic (AV-S8),21,26,23,1950,Small Sport Utility Vehicle 4WD
+88,Audi,Q7,Automatic (S8),20,26,22,2700,Standard Sport Utility Vehicle 4WD
+89,Audi,SQ7,Automatic (S8),15,21,17,3500,Standard Sport Utility Vehicle 4WD
+90,BMW,X7 xDrive40i,Automatic (S8),20,24,22,2700,Standard Sport Utility Vehicle 4WD
+91,Aston Martin,Vantage,Automatic 8-spd,15,22,18,3300,Two Seaters
+92,Aston Martin,DB12 V8,Automatic 8-spd,15,22,17,3500,Minicompact Cars
+93,Mercedes-Benz,AMG CLA35 4matic,Automatic (AM8),22,29,25,2400,Compact Cars
+94,Mercedes-Benz,CLA250 4matic,Automatic (AM8),25,34,29,2050,Compact Cars
+95,Mercedes-Benz,CLA250,Automatic (AM8),26,36,30,2000,Compact Cars
+96,Cadillac,CT5 V,Automatic (S10),18,27,21,2850,Midsize Cars
+97,Cadillac,CT5,Automatic (S10),19,28,22,2700,Midsize Cars
+98,Cadillac,CT5 V AWD,Automatic (S10),17,26,20,3000,Midsize Cars
+99,Cadillac,CT5 AWD,Automatic (S10),18,26,21,2850,Midsize Cars
+100,Toyota,Crown AWD,Automatic (variable gear ratios),42,41,41,1100,Midsize Cars
+101,Toyota,Crown AWD,Automatic (AV-S6),29,32,30,1500,Midsize Cars
+102,Acura,Integra,Automatic (AV-S7),30,37,33,1800,Large Cars
+103,Acura,Integra A-Spec,Automatic (AV-S7),29,36,32,1850,Large Cars
+104,Acura,Integra A-Spec,Manual 6-spd,26,36,30,2000,Large Cars
+105,Kia,Soul,Automatic (variable gear ratios),27,33,30,1500,Small Station Wagons
+106,Kia,Soul Eco dynamics,Automatic (variable gear ratios),29,35,31,1450,Small Station Wagons
+107,Mercedes-Benz,AMG GLA35 4matic,Automatic (AM8),22,28,24,2500,Small Station Wagons
+108,Mercedes-Benz,AMG GLB35 4matic,Automatic (AM8),21,26,23,2600,Midsize Station Wagons
+109,Ram,1500 RHO 4WD,Automatic 8-spd,14,16,15,4000,Standard Pickup Trucks 4WD
+110,Mercedes-Benz,GLA250,Automatic (AM8),26,34,29,2050,Special Purpose Vehicle 2WD
+111,Mercedes-Benz,GLB250,Automatic (AM8),25,33,28,2150,Special Purpose Vehicle 2WD
+112,Honda,CR-V FWD,Automatic (variable gear ratios),28,34,30,1500,Small Sport Utility Vehicle 2WD
+113,Hyundai,Palisade FWD,Automatic (S8),19,26,22,2050,Small Sport Utility Vehicle 2WD
+114,Hyundai,Kona FWD,Automatic (AV-S1),28,35,31,1450,Small Sport Utility Vehicle 2WD
+115,Kia,Seltos FWD,Automatic (AV-S8),28,34,31,1450,Small Sport Utility Vehicle 2WD
+116,Dodge,Hornet AWD,Automatic 9-spd,21,29,24,1900,Small Sport Utility Vehicle 4WD
+117,Honda,CR-V AWD,Automatic (variable gear ratios),26,31,28,1600,Small Sport Utility Vehicle 4WD
+118,Hyundai,Palisade AWD,Automatic (S8),19,24,21,2150,Small Sport Utility Vehicle 4WD
+119,Hyundai,Kona AWD,Automatic (AV-S1),26,29,27,1700,Small Sport Utility Vehicle 4WD
+120,Kia,Seltos AWD,Automatic (S8),24,27,25,1800,Small Sport Utility Vehicle 4WD
+121,Kia,Seltos AWD,Automatic (AV-S8),27,31,29,1550,Small Sport Utility Vehicle 4WD
+122,Mercedes-Benz,GLA250 4matic,Automatic (AM8),25,33,28,2150,Small Sport Utility Vehicle 4WD
+123,Mercedes-Benz,GLB250 4matic,Automatic (AM8),24,33,27,2200,Small Sport Utility Vehicle 4WD
+124,Aston Martin,DBX 707,Automatic 9-spd,15,20,17,3500,Standard Sport Utility Vehicle 4WD
+125,Toyota,GR Supra,Automatic (S8),25,31,27,2200,Two Seaters
+126,Toyota,GR Supra,Manual 6-spd,19,27,21,2850,Two Seaters
+127,Audi,A3 quattro,Automatic (AM-S7),24,34,28,2150,Subcompact Cars
+128,BMW,M2 Coupe,Automatic (S8),16,23,19,3150,Subcompact Cars
+129,BMW,M4 CS Coupe,Automatic (S8),16,23,18,3300,Subcompact Cars
+130,MINI,Cooper Hardtop 2 door,Automatic (AM-S7),28,39,32,1850,Subcompact Cars
+131,Audi,S4,Automatic (S8),20,29,24,2500,Compact Cars
+132,Audi,A4 S line quattro,Automatic (AM-S7),23,32,26,2300,Compact Cars
+133,Audi,A4 quattro,Automatic (AM-S7),26,36,29,2050,Compact Cars
+134,BMW,M3 Sedan,Manual 6-spd,16,23,19,3150,Compact Cars
+135,BMW,M3 Competition Sedan,Automatic (S8),16,23,19,3150,Compact Cars
+136,BMW,M3 Competition M xDrive Sedan,Automatic (S8),16,23,18,3300,Compact Cars
+137,Cadillac,CT4,Automatic (S8),22,32,26,2300,Compact Cars
+138,Cadillac,CT4 AWD,Automatic (S8),21,31,25,2400,Compact Cars
+139,Cadillac,CT4,Automatic (S10),21,31,25,2400,Compact Cars
+140,Cadillac,CT4 V,Automatic (S10),20,29,23,2600,Compact Cars
+141,Cadillac,CT4 AWD,Automatic (S10),21,29,24,2500,Compact Cars
+142,Cadillac,CT4 V AWD,Automatic (S10),20,28,23,2600,Compact Cars
+143,Cadillac,CT4 V,Manual 6-spd,15,23,18,3300,Compact Cars
+144,Mazda,3 4-Door 2WD,Automatic (S6),27,37,31,1450,Compact Cars
+145,Mazda,3 4-Door 4WD,Automatic (S6),26,35,30,1500,Compact Cars
+146,Mercedes-Benz,C300,Automatic 9-spd,25,35,29,2050,Compact Cars
+147,Mercedes-Benz,C300 4matic,Automatic 9-spd,24,33,27,2200,Compact Cars
+148,Mercedes-Benz,AMG CLA45 S 4matic,Automatic (AM8),20,28,23,2600,Compact Cars
+149,MINI,Cooper S Hardtop 4 door,Automatic (AM-S7),28,39,32,1850,Compact Cars
+150,Toyota,Corolla Hatchback,Automatic (AV-S10),32,41,35,1300,Compact Cars
+151,Toyota,Corolla Hatchback XSE,Automatic (AV-S10),30,38,33,1350,Compact Cars
+152,Volkswagen,GLI,Automatic (AM-S7),25,35,29,1550,Compact Cars
+153,Volkswagen,GLI,Manual 6-spd,26,36,30,1500,Compact Cars
+154,Volkswagen,Jetta Sport/SE/SEL,Automatic (S8),29,40,33,1350,Compact Cars
+155,Volvo,S60 B5,Automatic (S8),27,36,30,2000,Compact Cars
+156,Volvo,S60 B5 AWD,Automatic (S8),25,34,28,2150,Compact Cars
+157,Alfa Romeo,Giulia,Automatic 8-spd,24,33,27,2200,Midsize Cars
+158,Alfa Romeo,Giulia AWD,Automatic 8-spd,23,31,26,2300,Midsize Cars
+159,Audi,S5 Sportback,Automatic (S8),20,29,23,2600,Midsize Cars
+160,Audi,RS 5 Sportback,Automatic (S8),18,25,20,3000,Midsize Cars
+161,Audi,RS 7,Automatic (S8),14,21,17,3500,Midsize Cars
+162,Audi,A5 Sportback S line quattro,Automatic (AM-S7),23,32,26,2300,Midsize Cars
+163,Audi,A6 quattro,Automatic (AM-S7),24,31,26,2300,Midsize Cars
+164,Audi,A5 Sportback quattro,Automatic (AM-S7),26,36,29,2050,Midsize Cars
+165,Audi,A7 quattro,Automatic (AM-S7),22,30,25,2400,Midsize Cars
+166,Cadillac,CT5 V,Manual 6-spd,13,20,15,4000,Midsize Cars
+167,Chevrolet,Malibu,Automatic (variable gear ratios),28,36,31,1450,Midsize Cars
+168,Honda,Civic 4Dr,Automatic (variable gear ratios),32,41,36,1250,Midsize Cars
+169,Honda,Civic 4Dr,Automatic (AV-S7),31,39,34,1350,Midsize Cars
+170,Hyundai,Elantra,Automatic (AV-S1),30,39,34,1350,Midsize Cars
+171,Hyundai,Elantra,Automatic (AM-S7),28,35,31,1450,Midsize Cars
+172,Hyundai,Elantra Hybrid,Automatic (AM-S6),49,52,50,900,Midsize Cars
+173,Hyundai,Elantra Hybrid Blue,Automatic (AM-S6),51,58,54,850,Midsize Cars
+174,Hyundai,Elantra N,Automatic (AM-S8),20,27,23,2600,Midsize Cars
+175,Hyundai,Elantra N,Manual 6-spd,21,29,24,2500,Midsize Cars
+176,Mazda,3 5-Door 2WD,Manual 6-spd,26,36,30,1500,Midsize Cars
+177,Mazda,3 5-Door 2WD,Automatic (S6),27,35,30,1500,Midsize Cars
+178,Mazda,3 5-Door 4WD,Automatic (S6),26,33,29,1550,Midsize Cars
+179,Toyota,Camry HEV AWD SE/XLE,Automatic (AV-S6),46,46,46,1000,Midsize Cars
+180,Toyota,Camry HEV AWD XSE,Automatic (AV-S6),44,43,44,1050,Midsize Cars
+181,Toyota,Camry HEV FF LE,Automatic (AV-S6),53,50,51,900,Midsize Cars
+182,Toyota,Camry HEV FF SE/XLE/XSE,Automatic (AV-S6),48,47,47,950,Midsize Cars
+183,Toyota,Camry HEV AWD LE,Automatic (AV-S6),51,49,50,900,Midsize Cars
+184,Volvo,S90 B6 AWD,Automatic (S8),23,31,26,2300,Midsize Cars
+185,Audi,A8 quattro,Automatic (S8),20,26,22,2700,Large Cars
+186,Audi,S8,Automatic (S8),15,24,18,3300,Large Cars
+187,Genesis,G80 AWD,Automatic (S8),20,29,24,2500,Large Cars
+188,Genesis,G90 AWD,Automatic (S8),18,26,21,2850,Large Cars
+189,Genesis,G90 MHEV,Automatic (S8),17,24,20,3000,Large Cars
+190,Honda,Civic 5Dr,Manual 6-spd,22,28,24,2500,Large Cars
+191,Hyundai,Sonata AWD,Automatic (S8),25,34,28,1600,Large Cars
+192,Hyundai,Sonata FWD,Automatic (S8),25,36,29,1550,Large Cars
+193,Hyundai,Sonata FWD,Automatic (AM-S8),23,32,27,1700,Large Cars
+194,Hyundai,Sonata Hybrid,Automatic (AM-S6),44,51,47,950,Large Cars
+195,Audi,A4 allroad quattro,Automatic (AM-S7),23,30,26,2300,Small Station Wagons
+196,Toyota,Crown Signia AWD,Automatic (AV-S6),39,37,38,1200,Small Station Wagons
+197,Volvo,V60CC B5 AWD,Automatic (S8),24,31,27,2200,Small Station Wagons
+198,Audi,RS 6 Avant,Automatic (S8),14,21,17,3500,Midsize Station Wagons
+199,Audi,A6 Allroad quattro,Automatic (AM-S7),22,30,25,2400,Midsize Station Wagons
+200,Volvo,V90CC B6 AWD,Automatic (S8),22,29,25,2400,Midsize Station Wagons
+201,Kia,Carnival Hybrid,Automatic (AM-S6),34,31,33,1350,Minivan - 2WD
+202,Acura,MDX FWD,Automatic (S10),19,26,22,2700,Small Sport Utility Vehicle 2WD
+203,Cadillac,XT4 FWD,Automatic (S9),24,29,26,2300,Small Sport Utility Vehicle 2WD
+204,Cadillac,XT5 FWD,Automatic (S9),22,29,24,2500,Small Sport Utility Vehicle 2WD
+205,Cadillac,XT6 FWD,Automatic (S9),21,27,23,2600,Small Sport Utility Vehicle 2WD
+206,Chevrolet,Equinox FWD,Automatic (variable gear ratios),26,28,27,1700,Small Sport Utility Vehicle 2WD
+207,Chevrolet,Blazer FWD,Automatic 9-spd,22,29,25,1800,Small Sport Utility Vehicle 2WD
+208,Hyundai,Kona FWD,Automatic (S8),26,32,28,1600,Small Sport Utility Vehicle 2WD
+209,Kia,Sportage FWD,Automatic (S8),25,32,28,1600,Small Sport Utility Vehicle 2WD
+210,Kia,Niro,Automatic (AM-S6),53,45,49,900,Small Sport Utility Vehicle 2WD
+211,Kia,Niro FE,Automatic (AM-S6),53,54,53,850,Small Sport Utility Vehicle 2WD
+212,Kia,Sorento FWD,Automatic (S8),23,31,26,1750,Small Sport Utility Vehicle 2WD
+213,Kia,Sorento FWD,Automatic (AM-S8),20,29,23,1950,Small Sport Utility Vehicle 2WD
+214,Acura,MDX AWD,Automatic (S10),19,25,21,2850,Small Sport Utility Vehicle 4WD
+215,Alfa Romeo,Stelvio AWD,Automatic 8-spd,22,28,24,2500,Small Sport Utility Vehicle 4WD
+216,Audi,SQ5,Automatic (S8),19,24,21,2850,Small Sport Utility Vehicle 4WD
+217,Audi,SQ5 Sportback,Automatic (S8),19,24,21,2850,Small Sport Utility Vehicle 4WD
+218,Audi,Q5 S line quattro,Automatic (AM-S7),23,28,25,2400,Small Sport Utility Vehicle 4WD
+219,Audi,Q5 Sportback S line quattro,Automatic (AM-S7),23,28,25,2400,Small Sport Utility Vehicle 4WD
+220,Audi,Q5 quattro,Automatic (AM-S7),23,29,26,2300,Small Sport Utility Vehicle 4WD
+221,BMW,X3 xDrive30i,Automatic (S8),27,33,29,2050,Small Sport Utility Vehicle 4WD
+222,BMW,X3 M50i xDrive,Automatic (S8),25,30,27,2200,Small Sport Utility Vehicle 4WD
+223,BMW,X4 xDrive30i,Automatic (S8),21,27,24,2500,Small Sport Utility Vehicle 4WD
+224,BMW,X4 M40i,Automatic (S8),22,26,23,2600,Small Sport Utility Vehicle 4WD
+225,BMW,X4 M,Automatic (S8),15,20,17,3500,Small Sport Utility Vehicle 4WD
+226,BMW,X4 M Competition,Automatic (S8),15,20,17,3500,Small Sport Utility Vehicle 4WD
+227,Buick,Envision AWD,Automatic (S9),22,28,24,1900,Small Sport Utility Vehicle 4WD
+228,Cadillac,XT5 AWD,Automatic (S9),21,27,23,2600,Small Sport Utility Vehicle 4WD
+229,Cadillac,XT6 AWD,Automatic (S9),21,26,23,2600,Small Sport Utility Vehicle 4WD
+230,Cadillac,XT4 AWD,Automatic (S9),23,28,25,2400,Small Sport Utility Vehicle 4WD
+231,Chevrolet,Equinox AWD,Automatic 8-spd,24,29,26,1750,Small Sport Utility Vehicle 4WD
+232,Chevrolet,Blazer AWD,Automatic 9-spd,22,27,24,1900,Small Sport Utility Vehicle 4WD
+233,Honda,Passport AWD,Automatic (S9),19,24,21,2150,Small Sport Utility Vehicle 4WD
+234,Hyundai,Kona AWD,Automatic (S8),24,29,26,1750,Small Sport Utility Vehicle 4WD
+235,Infiniti,QX55 AWD,Automatic (AV-S8),22,28,25,2400,Small Sport Utility Vehicle 4WD
+236,Jeep,Compass 4WD,Automatic 8-spd,24,32,27,1700,Small Sport Utility Vehicle 4WD
+237,Kia,Sportage AWD,Automatic (S8),23,27,25,1800,Small Sport Utility Vehicle 4WD
+238,Kia,Sportage Hybrid AWD,Automatic (AM-S6),38,38,38,1200,Small Sport Utility Vehicle 4WD
+239,Kia,Sportage Hybrid FWD,Automatic (AM-S6),42,44,43,1050,Small Sport Utility Vehicle 4WD
+240,Kia,Sorento AWD,Automatic (S8),23,28,25,1800,Small Sport Utility Vehicle 4WD
+241,Kia,Sorento AWD,Automatic (AM-S8),20,27,23,1950,Small Sport Utility Vehicle 4WD
+242,Kia,Sportage X-pro,Automatic (S8),23,30,26,1750,Small Sport Utility Vehicle 4WD
+243,Land Rover,Range Rover Evoque,Automatic (S9),20,27,22,2700,Small Sport Utility Vehicle 4WD
+244,Land Rover,Discovery Sport,Automatic (S9),19,23,20,3000,Small Sport Utility Vehicle 4WD
+245,Maserati,Grecale Modena,Automatic 8-spd,22,28,24,2500,Small Sport Utility Vehicle 4WD
+246,Mercedes-Benz,GLE350 4matic,Automatic 9-spd,19,26,22,2700,Small Sport Utility Vehicle 4WD
+247,Volvo,XC40 B5 AWD,Automatic (S8),23,30,26,2300,Small Sport Utility Vehicle 4WD
+248,Volvo,XC60 B5 AWD,Automatic (S8),23,30,26,2300,Small Sport Utility Vehicle 4WD
+249,Buick,Enclave FWD,Automatic 8-spd,20,27,23,1950,Standard Sport Utility Vehicle 2WD
+250,Chevrolet,Traverse FWD,Automatic 8-spd,20,27,23,1950,Standard Sport Utility Vehicle 2WD
+251,GMC,Acadia FWD,Automatic 8-spd,20,27,23,1950,Standard Sport Utility Vehicle 2WD
+252,Lincoln,Aviator RWD,Automatic (S10),18,25,21,2150,Standard Sport Utility Vehicle 2WD
+253,Acura,MDX AWD Type-S,Automatic (S10),17,21,19,3150,Standard Sport Utility Vehicle 4WD
+254,Audi,SQ8,Automatic (S8),15,21,17,3500,Standard Sport Utility Vehicle 4WD
+255,Audi,RS Q8 Performance,Automatic (S8),14,20,16,3750,Standard Sport Utility Vehicle 4WD
+256,Buick,Enclave AWD,Automatic 8-spd,19,24,21,2150,Standard Sport Utility Vehicle 4WD
+257,Chevrolet,Traverse AWD,Automatic 8-spd,19,24,21,2150,Standard Sport Utility Vehicle 4WD
+258,Ford,Explorer AWD,Automatic (S10),18,25,20,2250,Standard Sport Utility Vehicle 4WD
+259,Ford,Explorer AWD,Automatic 10-spd,18,25,21,2150,Standard Sport Utility Vehicle 4WD
+260,Genesis,GV80 MHEV,Automatic (S8),18,22,20,3000,Standard Sport Utility Vehicle 4WD
+261,GMC,Acadia AWD,Automatic 8-spd,19,24,21,2150,Standard Sport Utility Vehicle 4WD
+262,Land Rover,Discovery,Automatic (S8),19,24,21,2850,Standard Sport Utility Vehicle 4WD
+263,Land Rover,Range Rover MHEV,Automatic (S8),16,23,19,3150,Standard Sport Utility Vehicle 4WD
+264,Land Rover,Range Rover LWB MHEV,Automatic (S8),16,22,18,3300,Standard Sport Utility Vehicle 4WD
+265,Land Rover,Range Rover Sport MHEV,Automatic (S8),16,23,19,3150,Standard Sport Utility Vehicle 4WD
+266,Land Rover,Range Rover Sport SVR MHEV,Automatic (S8),16,22,18,3300,Standard Sport Utility Vehicle 4WD
+267,Land Rover,Range Rover SV MHEV,Automatic (S8),16,22,18,3300,Standard Sport Utility Vehicle 4WD
+268,Land Rover,Range Rover SV LWB MHEV,Automatic (S8),16,22,18,3300,Standard Sport Utility Vehicle 4WD
+269,Land Rover,Defender 110,Automatic (S8),18,20,19,3150,Standard Sport Utility Vehicle 4WD
+270,Land Rover,Defender 90,Automatic (S8),18,21,19,3150,Standard Sport Utility Vehicle 4WD
+271,Lincoln,Aviator AWD,Automatic (S10),17,25,20,2250,Standard Sport Utility Vehicle 4WD
+272,Mazda,CX-70 4WD,Automatic (S8),23,28,25,2400,Standard Sport Utility Vehicle 4WD
+273,Mercedes-Benz,AMG GLE63 S 4matic Plus Coupe,Automatic 9-spd,14,19,16,3750,Standard Sport Utility Vehicle 4WD
+274,Mercedes-Benz,AMG GLE63 S 4matic Plus,Automatic 9-spd,14,19,16,3750,Standard Sport Utility Vehicle 4WD
+275,Mercedes-Benz,AMG GLS63 4matic Plus,Automatic 9-spd,14,18,15,4000,Standard Sport Utility Vehicle 4WD
+276,Mercedes-Benz,GLS600 4matic Maybach,Automatic 9-spd,13,18,15,4000,Standard Sport Utility Vehicle 4WD
+277,Mercedes-Benz,GLE580 4matic,Automatic 9-spd,15,20,17,3500,Standard Sport Utility Vehicle 4WD
+278,Mercedes-Benz,GLS580 4matic,Automatic 9-spd,14,19,16,3750,Standard Sport Utility Vehicle 4WD
+279,Mercedes-Benz,GLE450 4matic,Automatic 9-spd,19,25,21,2850,Standard Sport Utility Vehicle 4WD
+280,Mercedes-Benz,GLE450 4matic (coupe),Automatic 9-spd,19,25,21,2850,Standard Sport Utility Vehicle 4WD
+281,Mercedes-Benz,GLS450 4matic,Automatic 9-spd,19,24,21,2850,Standard Sport Utility Vehicle 4WD
+282,Mercedes-Benz,AMG GLE53 4matic Plus,Automatic 9-spd,18,23,20,3000,Standard Sport Utility Vehicle 4WD
+283,Mercedes-Benz,AMG GLE53 4matic Plus Coupe,Automatic 9-spd,18,22,20,3000,Standard Sport Utility Vehicle 4WD
+284,Mercedes-Benz,G550,Automatic 9-spd,17,19,18,3300,Standard Sport Utility Vehicle 4WD
+285,Volvo,XC90 B6 AWD,Automatic (S8),20,26,23,2600,Standard Sport Utility Vehicle 4WD
+286,Volvo,XC90 B5 AWD,Automatic (S8),23,30,26,2300,Standard Sport Utility Vehicle 4WD
+287,Maserati,MC20,Automatic (S8),15,25,18,3300,Two Seaters
+288,Maserati,MC20 Spyder,Automatic (S8),15,25,18,3300,Two Seaters
+289,Audi,S3,Automatic (AM-S7),23,31,26,2300,Subcompact Cars
+290,BMW,230i Coupe,Automatic (S8),26,35,30,2000,Subcompact Cars
+291,BMW,230i xDrive Coupe,Automatic (S8),25,33,28,2150,Subcompact Cars
+292,BMW,M240i Coupe,Automatic (S8),23,32,26,2300,Subcompact Cars
+293,BMW,M240i xDrive Coupe,Automatic (S8),23,32,26,2300,Subcompact Cars
+294,BMW,M2 Coupe,Manual 6-spd,16,23,19,3150,Subcompact Cars
+295,Mercedes-Benz,CLE300 4matic (Convertible),Automatic 9-spd,23,32,26,2300,Subcompact Cars
+296,Mercedes-Benz,CLE300 4matic (Coupe),Automatic 9-spd,24,33,27,2200,Subcompact Cars
+297,Mercedes-Benz,CLE450 4matic (Convertible),Automatic 9-spd,23,32,26,2300,Subcompact Cars
+298,Mercedes-Benz,CLE450 4matic (Coupe),Automatic 9-spd,23,33,26,2300,Subcompact Cars
+299,Acura,TLX FWD,Automatic (S10),22,31,25,2400,Compact Cars
+300,Acura,TLX AWD A-SPEC,Automatic (S10),21,29,24,2500,Compact Cars
+301,Acura,TLX Type-S,Automatic (S10),19,25,21,2850,Compact Cars
+302,BMW,330i Sedan,Automatic (S8),28,35,31,1950,Compact Cars
+303,BMW,330i xDrive Sedan,Automatic (S8),26,34,29,2050,Compact Cars
+304,BMW,M340i Sedan,Automatic (S8),27,33,29,2050,Compact Cars
+305,BMW,M340i xDrive Sedan,Automatic (S8),26,33,29,2050,Compact Cars
+306,BMW,430i Gran Coupe,Automatic (S8),27,35,30,2000,Compact Cars
+307,BMW,430i xDrive Gran Coupe,Automatic (S8),25,34,29,2050,Compact Cars
+308,BMW,M440i Gran Coupe,Automatic (S8),26,32,28,2150,Compact Cars
+309,BMW,M440i xDrive Gran Coupe,Automatic (S8),25,31,27,2200,Compact Cars
+310,Mercedes-Benz,AMG C43 4matic,Automatic 9-spd,19,27,22,2700,Compact Cars
+311,Volkswagen,Jetta,Automatic (S8),29,39,33,1350,Compact Cars
+312,Audi,S6,Automatic (S8),19,27,22,2700,Midsize Cars
+313,Audi,S7,Automatic (S8),19,27,22,2700,Midsize Cars
+314,BMW,530i Sedan,Automatic (S8),28,35,31,1950,Midsize Cars
+315,BMW,530i xDrive Sedan,Automatic (S8),27,35,30,2000,Midsize Cars
+316,BMW,540i xDrive Sedan,Automatic (S8),26,33,28,2150,Midsize Cars
+317,Honda,Civic 4Dr,Manual 6-spd,27,37,31,1950,Midsize Cars
+318,Kia,K4,Automatic (AV-S1),29,39,33,1350,Midsize Cars
+319,Lexus,ES 350,Automatic (S8),22,32,25,1800,Midsize Cars
+320,Lexus,ES 350 F Sport,Automatic (S8),22,31,25,1800,Midsize Cars
+321,Lexus,ES 250 AWD,Automatic (S8),24,33,28,1600,Midsize Cars
+322,Lexus,ES 300h,Automatic (AV-S6),43,44,44,1050,Midsize Cars
+323,Mercedes-Benz,E450 4matic,Automatic 9-spd,22,31,25,2400,Midsize Cars
+324,Nissan,Altima,Automatic (variable gear ratios),27,39,32,1400,Midsize Cars
+325,Nissan,Altima AWD,Automatic (variable gear ratios),25,34,28,1600,Midsize Cars
+326,Nissan,Altima SL/SR,Automatic (variable gear ratios),27,37,31,1450,Midsize Cars
+327,Acura,Integra,Manual 6-spd,21,28,24,2500,Large Cars
+328,BMW,740i Sedan,Automatic (S8),25,31,28,2150,Large Cars
+329,BMW,740i xDrive Sedan,Automatic (S8),24,31,27,2200,Large Cars
+330,BMW,760i xDrive Sedan,Automatic (S8),18,25,20,3000,Large Cars
+331,Mercedes-Benz,S500 4matic,Automatic 9-spd,21,31,24,2500,Large Cars
+332,Porsche,Panamera,Automatic (AM-S8),18,25,21,2850,Large Cars
+333,Porsche,Panamera 4,Automatic (AM-S8),18,25,21,2850,Large Cars
+334,Mercedes-Benz,AMG GLC43 4matic,Automatic 9-spd,19,25,21,2850,Small Station Wagons
+335,Mercedes-Benz,AMG GLC43 4matic Coupe,Automatic 9-spd,18,24,21,2850,Small Station Wagons
+336,Mercedes-Benz,E450 4matic All-Terrain (wagon),Automatic 9-spd,22,31,25,2400,Midsize Station Wagons
+337,Chevrolet,Silverado 2WD,Automatic 10-spd,23,29,26,2100,Standard Pickup Trucks 2WD
+338,Chevrolet,Silverado 2WD,Automatic 8-spd,17,21,19,2400,Standard Pickup Trucks 2WD
+339,GMC,Sierra 2WD,Automatic 10-spd,23,29,26,2100,Standard Pickup Trucks 2WD
+340,GMC,Sierra 2WD,Automatic 8-spd,18,21,19,2400,Standard Pickup Trucks 2WD
+341,Chevrolet,Silverado 4WD,Automatic 10-spd,22,26,24,2250,Standard Pickup Trucks 4WD
+342,Chevrolet,Silverado Mud Terrain Tires 4WD,Automatic 10-spd,21,24,23,2350,Standard Pickup Trucks 4WD
+343,Chevrolet,Silverado 4WD ZR2,Automatic 10-spd,20,23,21,2600,Standard Pickup Trucks 4WD
+344,Chevrolet,Silverado 4WD,Automatic 8-spd,17,20,18,2500,Standard Pickup Trucks 4WD
+345,Chevrolet,Silverado Mud Terrain Tires 4WD,Automatic 8-spd,16,17,16,2850,Standard Pickup Trucks 4WD
+346,GMC,Sierra 4WD,Automatic 10-spd,22,26,24,2250,Standard Pickup Trucks 4WD
+347,GMC,Sierra Mud Terrain Tires 4WD,Automatic 10-spd,21,24,23,2350,Standard Pickup Trucks 4WD
+348,GMC,Sierra 4WD AT4X,Automatic 10-spd,19,20,19,2850,Standard Pickup Trucks 4WD
+349,GMC,Sierra 4WD,Automatic 8-spd,17,18,17,2650,Standard Pickup Trucks 4WD
+350,GMC,Sierra Mud Terrain Tires 4WD,Automatic 8-spd,16,17,16,2850,Standard Pickup Trucks 4WD
+351,Honda,Ridgeline AWD,Automatic (S9),18,24,21,2150,Standard Pickup Trucks 4WD
+352,Honda,Ridgeline AWD TrailSport,Automatic (S9),18,23,20,2250,Standard Pickup Trucks 4WD
+353,Chevrolet,Silverado Cab Chassis 2WD,Automatic 10-spd,15,18,16,2850,Special Purpose Vehicle 2WD
+354,Chevrolet,Silverado Cab Chassis 4WD,Automatic 10-spd,14,16,15,3000,Special Purpose Vehicle 4WD
+355,GMC,Sierra Cab Chassis 2WD,Automatic 10-spd,15,18,16,2850,Special Purpose Vehicle 2WD
+356,GMC,Sierra Cab Chassis 4WD,Automatic 10-spd,14,16,15,3000,Special Purpose Vehicle 4WD
+357,Chrysler,Pacifica,Automatic 9-spd,19,28,22,2050,Minivan - 2WD
+358,Chrysler,Voyager,Automatic 9-spd,19,28,22,2050,Minivan - 2WD
+359,Honda,Odyssey,Automatic (S10),19,28,22,2050,Minivan - 2WD
+360,Chrysler,Pacifica AWD,Automatic 9-spd,17,25,20,2250,Minivan - 4WD
+361,Hyundai,Santa Fe Hybrid FWD,Automatic (AM-S6),36,35,36,1250,Small Sport Utility Vehicle 2WD
+362,Hyundai,Santa Cruz FWD,Automatic (S8),22,30,25,1800,Small Sport Utility Vehicle 2WD
+363,Hyundai,Santa Fe FWD,Automatic (AM-S8),20,29,24,1900,Small Sport Utility Vehicle 2WD
+364,Nissan,Kicks,Automatic (variable gear ratios),28,35,31,1450,Small Sport Utility Vehicle 2WD
+365,Audi,Q3,Automatic (S8),22,29,25,2400,Small Sport Utility Vehicle 4WD
+366,BMW,X1 xDrive28i,Automatic (AM-S7),24,33,28,2150,Small Sport Utility Vehicle 4WD
+367,BMW,X1 M35i,Automatic (AM-S7),23,31,26,2300,Small Sport Utility Vehicle 4WD
+368,BMW,X2 xDrive28i,Automatic (AM-S7),24,33,28,2150,Small Sport Utility Vehicle 4WD
+369,BMW,X2 M35i,Automatic (AM-S7),23,32,26,2300,Small Sport Utility Vehicle 4WD
+370,Hyundai,Santa Fe Hybrid AWD,Automatic (AM-S6),35,34,34,1350,Small Sport Utility Vehicle 4WD
+371,Hyundai,Santa Cruz AWD,Automatic (S8),21,29,24,1900,Small Sport Utility Vehicle 4WD
+372,Hyundai,Santa Cruz AWD,Automatic (AM-S8),19,27,22,2050,Small Sport Utility Vehicle 4WD
+373,Hyundai,Santa Fe AWD XRT,Automatic (AM-S8),19,26,22,2050,Small Sport Utility Vehicle 4WD
+374,Hyundai,Santa Fe AWD,Automatic (AM-S8),20,28,23,1950,Small Sport Utility Vehicle 4WD
+375,Hyundai,Santa Cruz XRT AWD,Automatic (AM-S8),18,26,21,2150,Small Sport Utility Vehicle 4WD
+376,Hyundai,Tucson Hybrid,Automatic (AM-S6),35,35,35,1300,Small Sport Utility Vehicle 4WD
+377,Hyundai,Tucson Hybrid Blue,Automatic (AM-S6),38,38,38,1200,Small Sport Utility Vehicle 4WD
+378,Mazda,CX-50 4WD,Automatic (S6),25,31,28,1600,Small Sport Utility Vehicle 4WD
+379,Mercedes-Benz,GLC300 4matic,Automatic 9-spd,23,31,26,2300,Small Sport Utility Vehicle 4WD
+380,Mercedes-Benz,GLC300 4matic Coupe,Automatic 9-spd,23,31,26,2300,Small Sport Utility Vehicle 4WD
+381,Nissan,Kicks AWD,Automatic (variable gear ratios),27,34,30,1500,Small Sport Utility Vehicle 4WD
+382,Volkswagen,Atlas 4motion Peak Edition,Automatic (S8),18,25,20,2250,Small Sport Utility Vehicle 4WD
+383,Dodge,Durango RWD,Automatic 8-spd,18,25,20,2250,Standard Sport Utility Vehicle 2WD
+384,Ford,Explorer RWD,Automatic (S10),18,25,21,2150,Standard Sport Utility Vehicle 2WD
+385,Ford,Explorer RWD,Automatic 10-spd,18,25,21,2150,Standard Sport Utility Vehicle 2WD
+386,Infiniti,QX60 FWD,Automatic (S9),22,28,24,2500,Standard Sport Utility Vehicle 2WD
+387,Infiniti,QX80 2WD,Automatic (S9),16,20,18,3300,Standard Sport Utility Vehicle 2WD
+388,Audi,Q8 quattro,Automatic (S8),17,23,19,3150,Standard Sport Utility Vehicle 4WD
+389,Dodge,Durango AWD,Automatic 8-spd,17,24,20,2250,Standard Sport Utility Vehicle 4WD
+390,Dodge,Durango SRT AWD,Automatic 8-spd,12,17,13,4600,Standard Sport Utility Vehicle 4WD
+391,Infiniti,QX60 AWD,Automatic (S9),22,27,24,2500,Standard Sport Utility Vehicle 4WD
+392,Infiniti,QX80 4WD,Automatic (S9),16,19,17,3500,Standard Sport Utility Vehicle 4WD
+393,Land Rover,Discovery MHEV,Automatic (S8),17,23,19,3150,Standard Sport Utility Vehicle 4WD
+394,Rolls-Royce,Cullinan,Automatic (S8),12,19,14,4250,Standard Sport Utility Vehicle 4WD
+395,Rolls-Royce,Cullinan Black Badge,Automatic (S8),12,19,14,4250,Standard Sport Utility Vehicle 4WD
+396,Audi,Q4 45 e-tron,Automatic (A1),125,104,115,650,Standard Sport Utility Vehicle 2WD
+397,Audi,Q6 e-tron quattro (19 inch wheels),Automatic (A1),105,93,99,750,Standard Sport Utility Vehicle 4WD
+398,Audi,Q6 e-tron quattro (20 inch wheels),Automatic (A1),102,89,95,800,Standard Sport Utility Vehicle 4WD
+399,Audi,Q8 e-tron quattro (20 inch wheels),Automatic (A1),77,80,78,950,Standard Sport Utility Vehicle 4WD
+400,Audi,Q8 e-tron quattro (21 inch wheels),Automatic (A1),73,75,74,1000,Standard Sport Utility Vehicle 4WD
+401,Audi,Q8 Sportback e-tron quattro (20 inch wheels),Automatic (A1),77,80,78,950,Standard Sport Utility Vehicle 4WD
+402,Audi,Q8 Sportback e-tron quattro (21 inch wheels),Automatic (A1),73,75,74,1000,Standard Sport Utility Vehicle 4WD
+403,Audi,SQ6 e-tron,Automatic (A1),96,82,89,850,Standard Sport Utility Vehicle 4WD
+404,Audi,SQ8 e-tron (20 inch wheels),Automatic (A1),68,72,70,1100,Standard Sport Utility Vehicle 4WD
+405,Audi,SQ8 e-tron (21/22 inch wheels),Automatic (A1),59,60,60,1250,Standard Sport Utility Vehicle 4WD
+406,Audi,SQ8 Sportback e-tron (20 inch wheels),Automatic (A1),68,72,70,1100,Standard Sport Utility Vehicle 4WD
+407,Audi,SQ8 Sportback e-tron (21/22 inch wheels),Automatic (A1),59,60,60,1250,Standard Sport Utility Vehicle 4WD
+408,BMW,i4 eDrive35 Gran Coupe (18 inch Wheels),Automatic (A1),117,114,116,650,Compact Cars
+409,BMW,i4 eDrive35 Gran Coupe (19 inch Wheels),Automatic (A1),108,104,106,700,Compact Cars
+410,BMW,i4 eDrive40 Gran Coupe (18 inch wheels),Automatic (A1),113,111,112,700,Compact Cars
+411,BMW,i4 eDrive40 Gran Coupe (19 inch Wheels),Automatic (A1),106,103,104,750,Compact Cars
+412,BMW,i4 M50 Gran Coupe (19 inch wheels),Automatic (A1),93,96,94,800,Compact Cars
+413,BMW,i4 M50 Gran Coupe (20 inch wheels),Automatic (A1),80,80,80,950,Compact Cars
+414,BMW,i4 xDrive40 Gran Coupe (18 inch Wheels),Automatic (A1),99,103,101,750,Compact Cars
+415,BMW,i4 xDrive40 Gran Coupe (19 inch Wheels),Automatic (A1),93,95,94,800,Compact Cars
+416,BMW,i5 eDrive40 Sedan (19 inch Wheels),Automatic (A1),104,105,105,700,Compact Cars
+417,BMW,i5 eDrive40 Sedan (20 inch Wheels),Automatic (A1),99,98,99,750,Compact Cars
+418,BMW,i5 eDrive40 Sedan (21 inch Wheels),Automatic (A1),97,94,96,800,Compact Cars
+419,BMW,i5 M60 xDrive Sedan (19 inch Wheels),Automatic (A1),89,91,90,850,Compact Cars
+420,BMW,i5 M60 xDrive Sedan (20 inch Wheels),Automatic (A1),88,88,88,850,Compact Cars
+421,BMW,i5 M60 xDrive Sedan (21 inch Wheels),Automatic (A1),83,85,84,900,Compact Cars
+422,BMW,i5 xDrive40 Sedan (19 inch Wheels),Automatic (A1),92,95,93,800,Compact Cars
+423,BMW,i5 xDrive40 Sedan (20 inch Wheels),Automatic (A1),92,94,93,800,Compact Cars
+424,BMW,i5 xDrive40 Sedan (21 inch Wheels),Automatic (A1),86,87,87,850,Compact Cars
+425,BMW,i7 eDrive50 Sedan (19 inch Wheels),Automatic (A1),85,93,88,850,Large Cars
+426,BMW,i7 eDrive50 Sedan (20 inch Wheels),Automatic (A1),82,88,85,900,Large Cars
+427,BMW,i7 eDrive50 Sedan (21 inch Wheels),Automatic (A1),84,90,87,900,Large Cars
+428,BMW,i7 M70 xDrive Sedan (20 inch Wheels),Automatic (A1),72,79,75,1000,Large Cars
+429,BMW,i7 M70 xDrive Sedan (21 inch Wheels),Automatic (A1),77,83,79,950,Large Cars
+430,BMW,i7 xDrive60 Sedan (19 inch wheels),Automatic (A1),85,91,88,850,Large Cars
+431,BMW,i7 xDrive60 Sedan (20 inch wheels),Automatic (A1),81,85,83,900,Large Cars
+432,BMW,i7 xDrive60 Sedan (21inch wheels),Automatic (A1),85,89,87,850,Large Cars
+433,BMW,iX M60 (21 inch Wheels),Automatic (A1),75,77,76,1000,Standard Sport Utility Vehicle 4WD
+434,BMW,iX M60 (22 inch Wheels),Automatic (A1),75,79,77,1000,Standard Sport Utility Vehicle 4WD
+435,BMW,iX xDrive40 (20 inch Wheels),Automatic (A1),87,85,86,900,Standard Sport Utility Vehicle 4WD
+436,BMW,iX xDrive40 (21 inch Wheels),Automatic (A1),84,81,83,900,Standard Sport Utility Vehicle 4WD
+437,BMW,iX xDrive40 (22 inch Wheels),Automatic (A1),89,85,87,850,Standard Sport Utility Vehicle 4WD
+438,BMW,iX xDrive50 (20 inch wheels),Automatic (A1),82,84,83,900,Standard Sport Utility Vehicle 4WD
+439,BMW,iX xDrive50 (21 inch wheels),Automatic (A1),82,81,81,950,Standard Sport Utility Vehicle 4WD
+440,BMW,iX xDrive50 (22 inch wheels),Automatic (A1),82,81,81,950,Standard Sport Utility Vehicle 4WD
+441,Bugatti Rimac,Nevera,Automatic (A1),52,54,53,1400,Two Seaters
+442,Chevrolet,Blazer EV AWD,Automatic (A1),102,87,95,800,Small Sport Utility Vehicle 4WD
+443,GMC,Hummer EV Pickup 2X,Automatic (A1),59,47,53,1450,Standard Pickup Trucks 4WD
+444,GMC,Hummer EV Pickup 3X,Automatic (A1),58,46,52,1450,Standard Pickup Trucks 4WD
+445,GMC,Hummer EV Pickup MT Tires 2X,Automatic (A1),52,42,47,1600,Standard Pickup Trucks 4WD
+446,GMC,Hummer EV Pickup MT Tires 3X,Automatic (A1),53,43,48,1600,Standard Pickup Trucks 4WD
+447,GMC,Hummer EV SUV 2X,Automatic (A1),59,46,53,1450,Standard Sport Utility Vehicle 4WD
+448,GMC,Hummer EV SUV 3X,Automatic (A1),58,46,52,1450,Standard Sport Utility Vehicle 4WD
+449,GMC,Hummer EV SUV MT Tires 2X,Automatic (A1),52,42,47,1600,Standard Sport Utility Vehicle 4WD
+450,GMC,Hummer EV SUV MT Tires 3X,Automatic (A1),53,43,48,1600,Standard Sport Utility Vehicle 4WD
+451,Genesis,Electrified G80,Automatic (A1),105,89,97,800,Midsize Cars
+452,Genesis,GV60 RWD,Automatic (A1),125,99,112,700,Small Sport Utility Vehicle 2WD
+453,Genesis,Electrified GV70,Automatic (A1),98,83,91,850,Small Sport Utility Vehicle 4WD
+454,Genesis,GV60 AWD Advanced (20 inch Wheels),Automatic (A1),103,86,95,800,Small Sport Utility Vehicle 4WD
+455,Genesis,GV60 AWD Performance,Automatic (A1),97,82,90,850,Small Sport Utility Vehicle 4WD
+456,Genesis,GV60 AWD (19 inch Wheels),Automatic (A1),110,90,100,750,Small Sport Utility Vehicle 4WD
+457,Hyundai,Kona Electric (17 inch Wheels),Automatic (A1),129,103,116,650,Small Sport Utility Vehicle 2WD
+458,Hyundai,Kona Electric (19 inch Wheels),Automatic (A1),113,93,103,700,Small Sport Utility Vehicle 2WD
+459,Hyundai,Kona Electric Standard Range,Automatic (A1),131,105,118,650,Small Sport Utility Vehicle 2WD
+460,Hyundai,Ioniq 5 N,Automatic (A1),84,72,78,950,Small Sport Utility Vehicle 4WD
+461,Hyundai,Ioniq 6 AWD (18 inch Wheels),Automatic (A1),130,111,121,650,Midsize Cars
+462,Hyundai,Ioniq 6 RWD (18 inch Wheels),Automatic (A1),144,120,132,600,Midsize Cars
+463,Hyundai,Ioniq 6 RWD (20 inch Wheels),Automatic (A1),123,100,111,650,Midsize Cars
+464,Hyundai,Ioniq 6 Standard Range,Automatic (A1),151,120,135,550,Midsize Cars
+465,Hyundai,Ioniq 6 AWD (20 inch Wheels),Automatic (A1),111,94,103,750,Midsize Cars
+466,Kia,EV9 Long Range RWD,Automatic (A1),100,78,89,850,Standard Sport Utility Vehicle 2WD
+467,Kia,EV9 Standard Range RWD,Automatic (A1),99,77,88,850,Standard Sport Utility Vehicle 2WD
+468,Kia,EV9 Long Range AWD,Automatic (A1),91,75,83,900,Standard Sport Utility Vehicle 4WD
+469,Kia,EV9 Long Range AWD GT-Line,Automatic (A1),88,72,80,950,Standard Sport Utility Vehicle 4WD
+470,Kia,Niro Electric,Automatic (A1),126,101,113,700,Small Sport Utility Vehicle 2WD
+471,Lucid,Air G Touring XR AWD with 19 inch wheels,Automatic (A1),129,126,128,600,Large Cars
+472,Lucid,Air G Touring XR AWD with 20 inch wheels,Automatic (A1),122,117,120,650,Large Cars
+473,Lucid,Air G Touring XR AWD with 21 inch wheels,Automatic (A1),114,109,112,700,Large Cars
+474,Lucid,Air Pure RWD with 19 inch wheels,Automatic (A1),149,142,146,500,Large Cars
+475,Lucid,Air Pure RWD with 20 inch wheels,Automatic (A1),132,125,129,600,Large Cars
+476,Lucid,Air Sapphire AWD,Automatic (A1),108,101,105,700,Large Cars
+477,Lucid,Air Touring AWD with 19 inch wheels,Automatic (A1),133,130,132,600,Large Cars
+478,Lucid,Air Touring AWD with 20 inch wheels,Automatic (A1),124,119,121,600,Large Cars
+479,Lucid,Air Touring AWD with 21 inch wheels,Automatic (A1),119,113,116,650,Large Cars
+480,Maserati,Grecale Folgore (20 inch Wheels),Automatic (A1),80,70,75,1000,Small Sport Utility Vehicle 4WD
+481,Maserati,Grecale Folgore (21 inch Wheels),Automatic (A1),65,59,62,1200,Small Sport Utility Vehicle 4WD
+482,Mercedes-Benz,AMG EQE 4matic Plus,Automatic (A1),69,71,70,1100,Midsize Cars
+483,Mercedes-Benz,EQE 350 4matic,Automatic (A1),87,85,86,900,Midsize Cars
+484,Mercedes-Benz,EQE 350 Plus,Automatic (A1),94,94,94,800,Midsize Cars
+485,Mercedes-Benz,EQE 500 4matic,Automatic (A1),85,84,85,900,Midsize Cars
+486,Mercedes-Benz,AMG EQS 4matic Plus,Automatic (A1),76,81,78,950,Large Cars
+487,Mercedes-Benz,EQS 450 4matic,Automatic (A1),91,93,92,850,Large Cars
+488,Mercedes-Benz,EQS 450 Plus,Automatic (A1),98,98,98,750,Large Cars
+489,Mercedes-Benz,EQS 580 4matic,Automatic (A1),93,93,93,800,Large Cars
+490,Mercedes-Benz,EQE 350 Plus (SUV),Automatic (A1),98,87,93,800,Midsize Station Wagons
+491,Mercedes-Benz,EQE 500 4matic (SUV),Automatic (A1),83,78,81,950,Midsize Station Wagons
+492,Mercedes-Benz,EQS 450 Plus (SUV),Automatic (A1),84,79,82,900,Standard Sport Utility Vehicle 2WD
+493,Mercedes-Benz,AMG EQE 4matic Plus (SUV),Automatic (A1),76,72,74,1000,Standard Sport Utility Vehicle 4WD
+494,Mercedes-Benz,EQE 350 4matic (SUV),Automatic (A1),84,78,81,950,Standard Sport Utility Vehicle 4WD
+495,Mercedes-Benz,EQS 450 4matic (SUV),Automatic (A1),80,78,79,950,Standard Sport Utility Vehicle 4WD
+496,Mercedes-Benz,EQS 580 4matic (SUV),Automatic (A1),82,78,80,950,Standard Sport Utility Vehicle 4WD
+497,Mercedes-Benz,EQS 680 4matic Maybach (SUV),Automatic (A1),76,76,76,1000,Standard Sport Utility Vehicle 4WD
+498,MINI,Countryman SE ALL4 (18 inch Wheels),Automatic (A1),99,94,96,800,Small Sport Utility Vehicle 4WD
+499,MINI,Countryman SE ALL4 (19 inch Wheels),Automatic (A1),94,88,91,850,Small Sport Utility Vehicle 4WD
+500,Nissan,LEAF,Automatic (A1),123,99,111,700,Midsize Cars
+501,Nissan,LEAF SV,Automatic (A1),121,98,109,700,Midsize Cars
+502,Polestar,2 Dual Motor (19 Inch Wheels),Automatic (A1),105,95,101,750,Midsize Cars
+503,Polestar,2 Dual Motor (20 Inch Wheels),Automatic (A1),101,92,97,800,Midsize Cars
+504,Polestar,2 Dual Motor Performance Pack,Automatic (A1),95,87,91,850,Midsize Cars
+505,Polestar,2 Single Motor (19 Inch Wheels),Automatic (A1),123,104,114,650,Midsize Cars
+506,Polestar,2 Single Motor (20 Inch Wheels),Automatic (A1),117,101,109,700,Midsize Cars
+507,Polestar,4 Long Range Single Motor,Automatic (A1),93,87,90,850,Standard Sport Utility Vehicle 2WD
+508,Polestar,3 Long Range Dual Motor (20 Inch Wheels),Automatic (A1),91,82,87,900,Standard Sport Utility Vehicle 4WD
+509,Polestar,3 Long Range Dual Motor (21 Inch Wheels),Automatic (A1),92,84,88,850,Standard Sport Utility Vehicle 4WD
+510,Polestar,3 Long Range Dual Motor (22 Inch Wheels),Automatic (A1),84,76,80,950,Standard Sport Utility Vehicle 4WD
+511,Polestar,3 Long Range Dual Motor Performance Pack,Automatic (A1),81,73,77,1000,Standard Sport Utility Vehicle 4WD
+512,Polestar,4 Long Range Dual Motor,Automatic (A1),86,80,83,900,Standard Sport Utility Vehicle 4WD
+513,Porsche,Taycan 4S Perf Battery Plus 19 inch Wheels,Automatic (A2),94,92,93,800,Compact Cars
+514,Porsche,Taycan Perf Battery Plus,Automatic (A2),94,90,92,800,Compact Cars
+515,Porsche,Taycan Performance Battery,Automatic (A2),94,88,91,850,Compact Cars
+516,Rivian,R1T All-Terrain Dual Large Plus (20in),Automatic (A1),76,67,72,1050,Standard Pickup Trucks 4WD
+517,Rivian,R1T All-Terrain Dual Max (20in),Automatic (A1),82,73,78,950,Standard Pickup Trucks 4WD
+518,Rivian,R1T All-Terrain Performance Dual Large Plus (20in),Automatic (A1),76,67,72,1050,Standard Pickup Trucks 4WD
+519,Rivian,R1T All-Terrain Performance Dual Max (20in),Automatic (A1),82,73,78,950,Standard Pickup Trucks 4WD
+520,Rivian,R1T Dual Large Plus (22in),Automatic (A1),89,75,82,900,Standard Pickup Trucks 4WD
+521,Rivian,R1T Dual Max (20in),Automatic (A1),86,74,80,950,Standard Pickup Trucks 4WD
+522,Rivian,R1T Dual Max (22in),Automatic (A1),93,80,87,850,Standard Pickup Trucks 4WD
+523,Rivian,R1T Dual Standard (20in),Automatic (A1),85,72,79,950,Standard Pickup Trucks 4WD
+524,Rivian,R1T Dual Standard (22in),Automatic (A1),92,77,85,900,Standard Pickup Trucks 4WD
+525,Rivian,R1T Performance Dual Large Plus (22in),Automatic (A1),89,75,82,900,Standard Pickup Trucks 4WD
+526,Rivian,R1T Performance Dual Max (20in),Automatic (A1),86,74,80,950,Standard Pickup Trucks 4WD
+527,Rivian,R1T Performance Dual Max (22in),Automatic (A1),93,80,87,850,Standard Pickup Trucks 4WD
+528,Rivian,R1S All-Terrain Dual Large Plus (20in),Automatic (A1),76,67,72,1050,Standard Sport Utility Vehicle 4WD
+529,Rivian,R1S All-Terrain Dual Max (20in),Automatic (A1),82,73,78,950,Standard Sport Utility Vehicle 4WD
+530,Rivian,R1S All-Terrain Performance  Dual Max (20in),Automatic (A1),82,73,78,950,Standard Sport Utility Vehicle 4WD
+531,Rivian,R1S All-Terrain Performance Dual Large Plus (20in),Automatic (A1),76,67,72,1050,Standard Sport Utility Vehicle 4WD
+532,Rivian,R1S Dual Large Plus (22in),Automatic (A1),89,75,82,900,Standard Sport Utility Vehicle 4WD
+533,Rivian,R1S Dual Max (20in),Automatic (A1),86,74,80,950,Standard Sport Utility Vehicle 4WD
+534,Rivian,R1S Dual Max (22in),Automatic (A1),91,77,84,900,Standard Sport Utility Vehicle 4WD
+535,Rivian,R1S Dual Standard (20in),Automatic (A1),85,72,79,950,Standard Sport Utility Vehicle 4WD
+536,Rivian,R1S Dual Standard (22in),Automatic (A1),92,77,85,900,Standard Sport Utility Vehicle 4WD
+537,Rivian,R1S Performance Dual Large Plus (22in),Automatic (A1),89,75,82,900,Standard Sport Utility Vehicle 4WD
+538,Rivian,R1S Performance Dual Max (20in),Automatic (A1),86,74,80,950,Standard Sport Utility Vehicle 4WD
+539,Rivian,R1S Performance Dual Max (22in),Automatic (A1),91,77,84,900,Standard Sport Utility Vehicle 4WD
+540,Rolls-Royce,Spectre Black Badge (22 inch wheels),Automatic (A1),70,80,74,1000,Compact Cars
+541,Rolls-Royce,Spectre Black Badge (23 inch wheels),Automatic (A1),67,74,70,1100,Compact Cars
+542,Rolls-Royce,Spectre (22 inch wheels),Automatic (A1),74,82,77,1000,Compact Cars
+543,Rolls-Royce,Spectre (23 inch Wheels),Automatic (A1),67,75,70,1100,Compact Cars
+544,Volkswagen,ID. Buzz,Automatic (A1),90,75,83,900,Minivan - 2WD
+545,Volkswagen,ID. Buzz 4motion,Automatic (A1),87,74,80,950,Minivan - 4WD
+546,Volvo,EC40 Twin,Automatic (A1),105,88,97,800,Small Sport Utility Vehicle 4WD
+547,Volvo,EX40 Twin,Automatic (A1),103,85,94,800,Small Sport Utility Vehicle 4WD
+548,Volvo,EC40,Automatic (A1),118,95,106,700,Small Sport Utility Vehicle 2WD
+549,Volvo,EX30 Single Motor extended range (18 Inch Wheels),Automatic (A1),124,103,114,650,Small Sport Utility Vehicle 2WD
+550,Volvo,EX30 Single Motor extended range (19/20 Inch Wheels),Automatic (A1),127,104,116,650,Small Sport Utility Vehicle 2WD
+551,Volvo,EX40,Automatic (A1),118,94,106,700,Small Sport Utility Vehicle 2WD
+552,Chevrolet,Corvette,Automatic (S8),16,25,19,3150,Two Seaters
+553,Chevrolet,Corvette E-Ray,Automatic (S8),16,24,19,3150,Two Seaters
+554,Chevrolet,Corvette Z06,Automatic (S8),12,20,14,4250,Two Seaters
+555,Chevrolet,Corvette Z06 Carbon Aero,Automatic (S8),12,19,14,4250,Two Seaters
+556,Mercedes-Benz,AMG SL43,Automatic 9-spd,19,27,22,2700,Minicompact Cars
+557,Mercedes-Benz,AMG SL63 4matic Plus,Automatic 9-spd,13,21,16,3750,Minicompact Cars
+558,Mercedes-Benz,AMG SL55 4matic Plus,Automatic 9-spd,13,21,16,3750,Minicompact Cars
+559,Subaru,BRZ,Manual 6-spd,20,27,22,2700,Minicompact Cars
+560,Subaru,BRZ,Automatic (S6),21,30,25,2400,Minicompact Cars
+561,Mercedes-Benz,AMG CLE53 4matic Plus (convertible),Automatic 9-spd,19,26,22,2700,Subcompact Cars
+562,Mercedes-Benz,AMG CLE53 4matic Plus (coupe),Automatic 9-spd,20,27,23,2600,Subcompact Cars
+563,Mercedes-Benz,AMG GT 43 (coupe),Automatic 9-spd,19,27,22,2700,Subcompact Cars
+564,Toyota,Corolla Hybrid,Automatic (variable gear ratios),50,43,47,950,Compact Cars
+565,Toyota,Corolla Hybrid AWD,Automatic (variable gear ratios),47,41,44,1050,Compact Cars
+566,Toyota,Corolla,Automatic (variable gear ratios),32,41,35,1300,Compact Cars
+567,Toyota,Corolla,Automatic (AV-S10),31,38,34,1350,Compact Cars
+568,Toyota,Corolla FX,Automatic (variable gear ratios),31,39,34,1350,Compact Cars
+569,Honda,Accord Hybrid Sport/Touring,Automatic (variable gear ratios),46,41,44,1050,Midsize Cars
+570,Mercedes-Benz,E350,Automatic 9-spd,25,33,28,2150,Midsize Cars
+571,Mercedes-Benz,E350 4matic,Automatic 9-spd,24,33,27,2200,Midsize Cars
+572,Nissan,Sentra,Automatic (variable gear ratios),30,40,34,1350,Midsize Cars
+573,Nissan,Sentra SR,Automatic (variable gear ratios),30,38,33,1350,Midsize Cars
+574,Honda,Civic 5Dr,Automatic (AV-S7),30,38,34,1350,Large Cars
+575,Honda,Civic 5Dr,Automatic (variable gear ratios),50,45,48,950,Large Cars
+576,Honda,Accord,Automatic (variable gear ratios),29,37,32,1400,Large Cars
+577,Honda,Accord Hybrid,Automatic (variable gear ratios),51,44,48,950,Large Cars
+578,Mercedes-Benz,Maybach S680 4matic,Automatic 9-spd,12,20,15,4000,Large Cars
+579,Subaru,Impreza,Automatic (AV-S8),27,34,30,1500,Small Station Wagons
+580,Nissan,Frontier 2WD,Automatic (S9),19,24,21,2150,Standard Pickup Trucks 2WD
+581,Toyota,Tundra 2WD,Automatic (S10),18,23,20,2250,Standard Pickup Trucks 2WD
+582,Jeep,Gladiator 4WD,Automatic 8-spd,17,22,19,2400,Standard Pickup Trucks 4WD
+583,Nissan,Frontier 4WD,Automatic (S9),17,21,19,2400,Standard Pickup Trucks 4WD
+584,Nissan,Frontier 4WD PRO4X,Automatic (S9),16,20,18,2500,Standard Pickup Trucks 4WD
+585,Toyota,Tundra 4WD,Automatic (S10),17,22,19,2400,Standard Pickup Trucks 4WD
+586,Toyota,Tundra 4WD PRO,Automatic (S10),18,20,19,2400,Standard Pickup Trucks 4WD
+587,Infiniti,QX50,Automatic (AV-S8),23,29,26,2300,Small Sport Utility Vehicle 2WD
+588,Kia,Telluride FWD,Automatic (S8),20,26,22,2050,Small Sport Utility Vehicle 2WD
+589,Nissan,Rogue FWD,Automatic (AV-S8),30,37,33,1350,Small Sport Utility Vehicle 2WD
+590,Nissan,Rogue FWD SL/Platinum,Automatic (AV-S8),29,36,32,1400,Small Sport Utility Vehicle 2WD
+591,Volkswagen,Atlas,Automatic (S8),20,26,22,2050,Small Sport Utility Vehicle 2WD
+592,Volkswagen,Atlas Cross Sport,Automatic (S8),20,26,23,1950,Small Sport Utility Vehicle 2WD
+593,Acura,RDX AWD,Automatic (S10),21,27,23,2600,Small Sport Utility Vehicle 4WD
+594,Acura,RDX AWD A-SPEC,Automatic (S10),21,26,23,2600,Small Sport Utility Vehicle 4WD
+595,Audi,Q3 S-Line quattro,Automatic (S8),20,28,23,2600,Small Sport Utility Vehicle 4WD
+596,Infiniti,QX50 AWD,Automatic (AV-S8),22,28,25,2400,Small Sport Utility Vehicle 4WD
+597,Jeep,Wrangler 2dr 4WD,Automatic 8-spd,20,23,21,2150,Small Sport Utility Vehicle 4WD
+598,Jeep,Wrangler 2dr 4WD,Manual 6-spd,17,23,19,2400,Small Sport Utility Vehicle 4WD
+599,Jeep,Wrangler 4dr 4WD,Automatic 8-spd,20,22,21,2150,Small Sport Utility Vehicle 4WD
+600,Jeep,Wrangler 4dr 4WD,Manual 6-spd,16,22,19,2400,Small Sport Utility Vehicle 4WD
+601,Kia,Telluride AWD,Automatic (S8),18,23,20,2250,Small Sport Utility Vehicle 4WD
+602,Lincoln,Nautilus HEV AWD,Automatic (variable gear ratios),30,31,30,1500,Small Sport Utility Vehicle 4WD
+603,Lincoln,Nautilus AWD,Automatic 8-spd,21,29,24,1900,Small Sport Utility Vehicle 4WD
+604,Mazda,CX-5 4WD,Automatic (S6),23,29,25,1800,Small Sport Utility Vehicle 4WD
+605,Nissan,Rogue AWD,Automatic (AV-S8),28,35,31,1450,Small Sport Utility Vehicle 4WD
+606,Nissan,Rogue AWD SL/Platinum,Automatic (AV-S8),28,34,31,1450,Small Sport Utility Vehicle 4WD
+607,Nissan,Rogue AWD Rock Creek,Automatic (AV-S8),27,32,29,1550,Small Sport Utility Vehicle 4WD
+608,Subaru,Crosstrek AWD,Automatic (AV-S8),27,34,29,1550,Small Sport Utility Vehicle 4WD
+609,Subaru,Crosstrek Wilderness AWD,Automatic (AV-S8),25,29,27,1700,Small Sport Utility Vehicle 4WD
+610,Volkswagen,Atlas SEL 4motion,Automatic (S8),18,25,21,2150,Small Sport Utility Vehicle 4WD
+611,Volkswagen,Atlas SE 4motion,Automatic (S8),19,26,21,2150,Small Sport Utility Vehicle 4WD
+612,Volkswagen,Atlas Cross Sport 4motion,Automatic (S8),19,26,21,2150,Small Sport Utility Vehicle 4WD
+613,Jeep,Wagoneer 2WD,Automatic 8-spd,17,24,20,2250,Standard Sport Utility Vehicle 2WD
+614,Jeep,Wagoneer L 2WD,Automatic 8-spd,17,24,20,2250,Standard Sport Utility Vehicle 2WD
+615,Jeep,Grand Cherokee L 2WD,Automatic 8-spd,19,26,21,2150,Standard Sport Utility Vehicle 2WD
+616,Jeep,Grand Cherokee 2WD,Automatic 8-spd,19,26,22,2050,Standard Sport Utility Vehicle 2WD
+617,Toyota,Sequoia 2WD,Automatic (S10),21,24,22,2050,Standard Sport Utility Vehicle 2WD
+618,Bentley,Bentayga,Automatic (S8),14,21,16,3750,Standard Sport Utility Vehicle 4WD
+619,Bentley,Bentayga EWB,Automatic (S8),14,21,16,3750,Standard Sport Utility Vehicle 4WD
+620,Cadillac,Escalade V AWD,Automatic (S10),11,17,13,4600,Standard Sport Utility Vehicle 4WD
+621,INEOS Automotive,Grenadier,Automatic (S8),15,15,15,4000,Standard Sport Utility Vehicle 4WD
+622,INEOS Automotive,Grenadier Trialmaster Edition,Automatic (S8),14,14,14,4250,Standard Sport Utility Vehicle 4WD
+623,Jeep,Grand Wagoneer 4WD,Automatic 8-spd,14,20,17,3500,Standard Sport Utility Vehicle 4WD
+624,Jeep,Grand Wagoneer L 4WD,Automatic 8-spd,14,20,17,3500,Standard Sport Utility Vehicle 4WD
+625,Jeep,Wagoneer 4WD,Automatic 8-spd,16,23,19,2400,Standard Sport Utility Vehicle 4WD
+626,Jeep,Wagoneer L 4WD,Automatic 8-spd,16,23,19,2400,Standard Sport Utility Vehicle 4WD
+627,Jeep,Grand Cherokee L 4WD,Automatic 8-spd,18,25,21,2150,Standard Sport Utility Vehicle 4WD
+628,Jeep,Grand Cherokee 4WD,Automatic 8-spd,19,26,22,2050,Standard Sport Utility Vehicle 4WD
+629,Land Rover,Defender 130,Automatic (S8),14,19,16,3750,Standard Sport Utility Vehicle 4WD
+630,Mazda,CX-90 4WD,Automatic (S8),24,28,25,1800,Standard Sport Utility Vehicle 4WD
+631,Mercedes-Benz,AMG G63,Automatic 9-spd,14,16,15,4000,Standard Sport Utility Vehicle 4WD
+632,Porsche,Cayenne,Automatic (S8),17,23,19,3150,Standard Sport Utility Vehicle 4WD
+633,Porsche,Cayenne Coupe,Automatic (S8),17,23,19,3150,Standard Sport Utility Vehicle 4WD
+634,Subaru,Ascent,Automatic (AV-S8),20,26,22,2050,Standard Sport Utility Vehicle 4WD
+635,Subaru,Ascent Limited/Touring/Onyx AWD,Automatic (AV-S8),19,25,21,2150,Standard Sport Utility Vehicle 4WD
+636,Toyota,Sequoia 4WD,Automatic (S10),19,22,20,2250,Standard Sport Utility Vehicle 4WD
+637,Bugatti,Mistral,Automatic (AM-S7),8,12,9,6650,Two Seaters
+638,Ferrari,F167 ABA,Automatic (AM8),12,19,14,4250,Two Seaters
+639,Ferrari,Daytona SP3,Automatic (AM7),12,16,13,4600,Two Seaters
+640,Lamborghini,Revuelto,Automatic (AM-S8),10,17,12,5000,Two Seaters
+641,Mercedes-Benz,AMG GT 55 4matic Plus (coupe),Automatic 9-spd,12,19,14,4250,Two Seaters
+642,Mercedes-Benz,AMG GT 63 4matic Plus (coupe),Automatic 9-spd,12,19,14,4250,Two Seaters
+643,Porsche,718 Boxster GTS,Manual 6-spd,17,24,19,3150,Two Seaters
+644,Porsche,718 Boxster GTS,Automatic (AM-S7),19,24,21,2850,Two Seaters
+645,Porsche,718 Cayman GTS,Manual 6-spd,17,24,19,3150,Two Seaters
+646,Porsche,718 Cayman GTS,Automatic (AM-S7),19,24,21,2850,Two Seaters
+647,Ferrari,Roma Spider,Automatic (AM8),17,22,19,3150,Minicompact Cars
+648,Porsche,911 Carrera,Automatic (AM-S8),18,25,21,2850,Minicompact Cars
+649,Porsche,911 Carrera Cabriolet,Automatic (AM-S8),18,25,21,2850,Minicompact Cars
+650,Porsche,911 Turbo,Automatic (AM-S8),14,21,17,3500,Minicompact Cars
+651,Porsche,911 Turbo Cabriolet,Automatic (AM-S8),14,20,16,3750,Minicompact Cars
+652,Porsche,911 Turbo S,Automatic (AM-S8),14,20,16,3750,Minicompact Cars
+653,Porsche,911 Turbo S Cabriolet,Automatic (AM-S8),14,20,16,3750,Minicompact Cars
+654,Toyota,GR Corolla,Automatic (S8),19,27,22,2700,Subcompact Cars
+655,Toyota,GR Corolla,Manual 6-spd,21,28,24,2500,Subcompact Cars
+656,Nissan,Versa,Automatic (variable gear ratios),32,40,35,1300,Compact Cars
+657,Nissan,Versa,Manual 5-spd,27,35,30,1500,Compact Cars
+658,Mercedes-Benz,S580 4matic Maybach,Automatic 9-spd,16,27,20,3000,Large Cars
+659,Mercedes-Benz,S580 4matic,Automatic 9-spd,17,25,20,3000,Large Cars
+660,Ford,Escape FWD HEV,Automatic (variable gear ratios),42,36,39,1150,Small Sport Utility Vehicle 2WD
+661,Ford,Escape FWD,Automatic 8-spd,27,34,30,1500,Small Sport Utility Vehicle 2WD
+662,GMC,Terrain FWD,Automatic (variable gear ratios),26,28,27,1700,Small Sport Utility Vehicle 2WD
+663,Hyundai,Venue,Automatic (AV-S1),29,32,31,1450,Small Sport Utility Vehicle 2WD
+664,Lincoln,Corsair FWD,Automatic (S8),22,30,25,1800,Small Sport Utility Vehicle 2WD
+665,Nissan,Pathfinder 2WD,Automatic (S9),20,27,23,1950,Small Sport Utility Vehicle 2WD
+666,Ford,Escape AWD,Automatic 8-spd,23,31,26,1750,Small Sport Utility Vehicle 4WD
+667,Ford,Escape AWD HEV,Automatic (variable gear ratios),42,36,39,1150,Small Sport Utility Vehicle 4WD
+668,GMC,Terrain AWD,Automatic 8-spd,24,28,25,1800,Small Sport Utility Vehicle 4WD
+669,Lincoln,Corsair AWD,Automatic (S8),21,28,24,1900,Small Sport Utility Vehicle 4WD
+670,Mazda,CX-30 4WD,Automatic (S6),26,33,29,1550,Small Sport Utility Vehicle 4WD
+671,Mercedes-Benz,GLE350,Automatic 9-spd,21,28,23,2600,Small Sport Utility Vehicle 4WD
+672,Nissan,Pathfinder 4WD,Automatic (S9),21,27,23,1950,Small Sport Utility Vehicle 4WD
+673,Nissan,Pathfinder 4WD Rock Creek,Automatic (S9),20,23,21,2850,Small Sport Utility Vehicle 4WD
+674,Porsche,Macan,Automatic (AM-S7),19,25,21,2850,Small Sport Utility Vehicle 4WD
+675,Porsche,Macan S,Automatic (AM-S7),17,23,19,3150,Small Sport Utility Vehicle 4WD
+676,Porsche,Macan T,Automatic (AM-S7),19,25,21,2850,Small Sport Utility Vehicle 4WD
+677,Cadillac,Escalade 2WD,Automatic 10-spd,15,19,17,3500,Standard Sport Utility Vehicle 2WD
+678,Chevrolet,Tahoe 2WD,Automatic 10-spd,15,20,17,3500,Standard Sport Utility Vehicle 2WD
+679,Chevrolet,Suburban 2WD,Automatic 10-spd,15,19,16,3750,Standard Sport Utility Vehicle 2WD
+680,GMC,Yukon 2WD,Automatic 10-spd,15,20,17,3500,Standard Sport Utility Vehicle 2WD
+681,GMC,Yukon XL 2WD,Automatic 10-spd,15,19,16,3750,Standard Sport Utility Vehicle 2WD
+682,Cadillac,Escalade 4WD,Automatic 10-spd,14,18,16,3750,Standard Sport Utility Vehicle 4WD
+683,Chevrolet,Tahoe 4WD,Automatic 10-spd,14,18,16,3750,Standard Sport Utility Vehicle 4WD
+684,Chevrolet,Suburban 4WD,Automatic 10-spd,14,18,16,3750,Standard Sport Utility Vehicle 4WD
+685,Ferrari,Purosangue,Automatic (AM8),11,15,12,5000,Standard Sport Utility Vehicle 4WD
+686,GMC,Yukon 4WD,Automatic 10-spd,14,18,16,3750,Standard Sport Utility Vehicle 4WD
+687,GMC,Yukon XL 4WD,Automatic 10-spd,14,18,16,3750,Standard Sport Utility Vehicle 4WD
+688,Land Rover,Range Rover P400 MHEV,Automatic (S8),19,24,21,2850,Standard Sport Utility Vehicle 4WD
+689,Land Rover,Range Rover P400 LWB MHEV,Automatic (S8),19,24,21,2850,Standard Sport Utility Vehicle 4WD
+690,Land Rover,Range Rover Sport P360 MHEV,Automatic (S8),20,25,22,2700,Standard Sport Utility Vehicle 4WD
+691,Land Rover,Range Rover Sport P400 MHEV,Automatic (S8),20,25,22,2700,Standard Sport Utility Vehicle 4WD
+692,Land Rover,Defender 110 MHEV,Automatic (S8),18,20,19,3150,Standard Sport Utility Vehicle 4WD
+693,Land Rover,Defender 90 MHEV,Automatic (S8),18,21,19,3150,Standard Sport Utility Vehicle 4WD
+694,Land Rover,Defender 130 P300 MHEV,Automatic (S8),17,20,18,3300,Standard Sport Utility Vehicle 4WD
+695,Land Rover,Defender 130 P400 MHEV,Automatic (S8),18,20,19,3150,Standard Sport Utility Vehicle 4WD
+696,Land Rover,Defender 130 Outbound,Automatic (S8),16,19,18,3300,Standard Sport Utility Vehicle 4WD
+697,Nissan,Pathfinder 4WD Platinum,Automatic (S9),20,25,22,2050,Standard Sport Utility Vehicle 4WD
+698,Porsche,Cayenne Turbo GT,Automatic (S8),15,20,17,3500,Standard Sport Utility Vehicle 4WD
+699,Porsche,Cayenne GTS,Automatic (S8),15,22,18,3300,Standard Sport Utility Vehicle 4WD
+700,Porsche,Cayenne GTS Coupe,Automatic (S8),16,22,18,3300,Standard Sport Utility Vehicle 4WD
+701,Alfa Romeo,Tonale eAWD,Automatic 6-spd,29,29,29,1550,Small Sport Utility Vehicle 4WD
+702,Audi,Q5 Plug-In Hybrid quattro,Automatic (AM-S7),25,27,26,2300,Small Sport Utility Vehicle 4WD
+703,Bentley,Bentayga Hybrid,Automatic (S8),19,23,21,2850,Standard Sport Utility Vehicle 4WD
+704,BMW,XM,Automatic (S8),12,17,14,4250,Standard Sport Utility Vehicle 4WD
+705,Chrysler,Pacifica Hybrid,Automatic (variable gear ratios),29,30,30,1500,Minivan - 2WD
+706,Dodge,Hornet PHEV AWD,Automatic 6-spd,29,29,29,1550,Small Sport Utility Vehicle 4WD
+707,Ferrari,296 GTB,Automatic (AM-S8),16,22,18,3300,Two Seaters
+708,Ferrari,296 GTS,Automatic (AM-S8),15,21,18,3300,Two Seaters
+709,Ferrari,SF90 Spider,Automatic (AM8),16,19,17,3500,Two Seaters
+710,Ferrari,SF90 XX Spider,Automatic (AM8),16,19,17,3500,Two Seaters
+711,Ferrari,SF90 XX Stradale,Automatic (AM8),16,19,17,3500,Two Seaters
+712,Ford,Escape FWD PHEV,Automatic (variable gear ratios),42,37,40,1150,Small Sport Utility Vehicle 2WD
+713,Jeep,Wrangler 4dr 4xe,Automatic 8-spd,20,20,20,2250,Small Sport Utility Vehicle 4WD
+714,Jeep,Grand Cherokee 4xe,Automatic 8-spd,23,24,23,1950,Standard Sport Utility Vehicle 4WD
+715,Kia,Niro Plug-in Hybrid,Automatic (AM-S6),49,47,48,950,Small Sport Utility Vehicle 2WD
+716,Kia,Sportage Plug-in Hybrid,Automatic (AM-S6),36,35,35,1300,Small Sport Utility Vehicle 4WD
+717,Land Rover,Range Rover P550 PHEV,Automatic (S8),21,22,21,2850,Standard Sport Utility Vehicle 4WD
+718,Land Rover,Range Rover Sport P460 PHEV,Automatic (S8),21,22,21,2850,Standard Sport Utility Vehicle 4WD
+719,Lexus,NX 450h Plus AWD,Automatic (AV-S6),38,33,36,1650,Small Sport Utility Vehicle 4WD
+720,Lincoln,Corsair AWD PHEV,Automatic (variable gear ratios),34,32,33,1350,Small Sport Utility Vehicle 4WD
+721,Mazda,CX-70 4WD PHEV,Automatic (S8),24,27,25,2400,Standard Sport Utility Vehicle 4WD
+722,Mazda,CX-90 4WD PHEV,Automatic (S8),24,27,25,2400,Standard Sport Utility Vehicle 4WD
+723,Mercedes-Benz,GLC350e 4matic with EQ Hybrid Tech,Automatic 9-spd,23,28,25,2400,Small Sport Utility Vehicle 4WD
+724,Mercedes-Benz,GLE450e 4matic,Automatic 9-spd,21,26,23,2600,Standard Sport Utility Vehicle 4WD
+725,Mitsubishi,Outlander PHEV,Automatic (A1),25,27,26,1750,Standard Sport Utility Vehicle 4WD
+726,Volvo,S60 T8 AWD,Automatic (S8),30,33,31,1950,Compact Cars
+727,Volvo,V60 T8 AWD,Automatic (S8),30,33,31,1950,Small Station Wagons
+728,Volvo,XC60 T8 AWD,Automatic (S8),28,28,28,2150,Small Sport Utility Vehicle 4WD
+729,Volvo,XC90 T8 AWD,Automatic (S8),26,27,27,2200,Standard Sport Utility Vehicle 4WD
+730,Audi,Q4 55 e-tron quattro,Automatic (A1),107,92,100,750,Standard Sport Utility Vehicle 4WD
+731,Audi,Q4 Sportback 55 e-tron quattro,Automatic (A1),107,92,100,750,Standard Sport Utility Vehicle 4WD
+732,Audi,Q6 e-tron (19 inch wheels),Automatic (A1),106,93,100,750,Standard Sport Utility Vehicle 2WD
+733,Audi,Q6 e-tron (20 inch wheels),Automatic (A1),103,88,96,800,Standard Sport Utility Vehicle 2WD
+734,Audi,Q6 e-tron ultra,Automatic (A1),112,96,104,750,Standard Sport Utility Vehicle 2WD
+735,Audi,Q6 Sportback e-tron quattro (19 inch wheels),Automatic (A1),109,97,103,750,Standard Sport Utility Vehicle 4WD
+736,Audi,Q6 Sportback e-tron quattro (20 inch wheels),Automatic (A1),104,92,98,750,Standard Sport Utility Vehicle 4WD
+737,Audi,S e-tron GT (20 inch wheels),Automatic (A1),91,88,90,850,Subcompact Cars
+738,Audi,S e-tron GT (21 inch wheels),Automatic (A1),89,85,88,850,Subcompact Cars
+739,Audi,SQ6 Sportback e-tron,Automatic (A1),97,85,91,850,Standard Sport Utility Vehicle 4WD
+740,Cadillac,LYRIQ,Automatic (A1),100,83,92,800,Small Sport Utility Vehicle 2WD
+741,Cadillac,LYRIQ AWD (11 kW Charger),Automatic (A1),98,80,89,850,Small Sport Utility Vehicle 4WD
+742,Cadillac,LYRIQ AWD (19 kW Charger),Automatic (A1),93,77,86,900,Small Sport Utility Vehicle 4WD
+743,Chevrolet,Blazer EV RWD,Automatic (A1),106,85,95,800,Small Sport Utility Vehicle 2WD
+744,Chevrolet,Equinox EV AWD (11 kW Charger),Automatic (A1),112,95,103,750,Small Sport Utility Vehicle 4WD
+745,Chevrolet,Equinox EV AWD (19 kW Charger),Automatic (A1),103,88,96,800,Small Sport Utility Vehicle 4WD
+746,Chevrolet,Equinox EV FWD,Automatic (A1),117,100,109,700,Small Sport Utility Vehicle 2WD
+747,Chevrolet,Silverado EV 8WT,Automatic (A1),74,61,68,1100,Standard Pickup Trucks 4WD
+748,Chevrolet,Silverado EV 5WT (11 kW Charger),Automatic (A1),77,63,70,1100,Standard Pickup Trucks 4WD
+749,Chevrolet,Silverado EV (11 kW Charger),Automatic (A1),74,61,68,1100,Standard Pickup Trucks 4WD
+750,Chevrolet,Silverado EV (19 kW Charger),Automatic (A1),70,59,64,1200,Standard Pickup Trucks 4WD
+751,Chevrolet,Silverado EV 5WT (19 kW Charger),Automatic (A1),77,63,70,1100,Standard Pickup Trucks 4WD
+752,Fiat,500e,Automatic (A1),127,104,116,650,Minicompact Cars
+753,Fiat,500e All Season,Automatic (A1),121,100,110,700,Minicompact Cars
+754,Ford,F-150 Lightning 4WD ER1,Automatic (A1),78,63,70,1100,Standard Pickup Trucks 4WD
+755,Ford,F-150 Lightning 4WD PRO ER1,Automatic (A1),78,63,70,1100,Standard Pickup Trucks 4WD
+756,Ford,F-150 Lightning 4WD SR,Automatic (A1),76,61,68,1100,Standard Pickup Trucks 4WD
+757,Ford,F-150 Lightning Platinum 4WD,Automatic (A1),73,60,66,1150,Standard Pickup Trucks 4WD
+758,GMC,Sierra EV,Automatic (A1),70,59,64,1200,Standard Pickup Trucks 4WD
+759,Hyundai,Ioniq 5 AWD (19 inch Wheels),Automatic (A1),116,96,106,700,Small Sport Utility Vehicle 4WD
+760,Hyundai,Ioniq 5 AWD (20 inch Wheels),Automatic (A1),108,88,98,800,Small Sport Utility Vehicle 4WD
+761,Hyundai,Ioniq 5 AWD XRT,Automatic (A1),103,85,94,800,Small Sport Utility Vehicle 4WD
+762,Hyundai,Ioniq 5 RWD,Automatic (A1),129,100,114,700,Small Sport Utility Vehicle 2WD
+763,Hyundai,Ioniq 5 Standard range,Automatic (A1),131,100,115,650,Small Sport Utility Vehicle 2WD
+764,Maserati,Grancabrio Folgore,Automatic (A1),83,81,82,900,Subcompact Cars
+765,Maserati,Granturismo Folgore,Automatic (A1),85,81,83,900,Subcompact Cars
+766,Mercedes-Benz,G 580 with EQ Technology,Automatic (A2),68,56,62,1200,Standard Sport Utility Vehicle 4WD
+767,Nissan,ARIYA e-4ORCE 63kWh,Automatic (A1),101,89,95,800,Small Sport Utility Vehicle 4WD
+768,Nissan,ARIYA ENGAGE+/EVOLVE+ e-4ORCE 87kWh,Automatic (A1),97,86,92,800,Small Sport Utility Vehicle 4WD
+769,Nissan,ARIYA EVOLVE+ FWD 87kWh,Automatic (A1),105,91,98,750,Small Sport Utility Vehicle 2WD
+770,Nissan,ARIYA FWD 63kWh,Automatic (A1),109,94,101,750,Small Sport Utility Vehicle 2WD
+771,Nissan,ARIYA PLATINUM+ e-4ORCE 87kWh 19in. Wheels,Automatic (A1),93,87,90,850,Small Sport Utility Vehicle 4WD
+772,Nissan,ARIYA PLATINUM+ e-4ORCE 87kWh 20in. Wheels,Automatic (A1),89,84,87,850,Small Sport Utility Vehicle 4WD
+773,Polestar,3 Long Range Single Motor (20 Inch Wheels),Automatic (A1),103,84,94,800,Standard Sport Utility Vehicle 2WD
+774,Polestar,3 Long Range Single Motor (21 Inch Wheels),Automatic (A1),105,86,95,800,Standard Sport Utility Vehicle 2WD
+775,Polestar,3 Long Range Single Motor (22 Inch Wheels),Automatic (A1),100,82,91,850,Standard Sport Utility Vehicle 2WD
+776,Porsche,Macan 4 Electric,Automatic (A1),107,89,98,800,Small Sport Utility Vehicle 4WD
+777,Porsche,Macan 4S Electric,Automatic (A1),98,83,91,850,Small Sport Utility Vehicle 4WD
+778,Porsche,Macan Turbo Electric,Automatic (A1),99,84,91,850,Small Sport Utility Vehicle 4WD
+779,Porsche,Taycan 4 Cross Turismo,Automatic (A2),84,79,81,950,Midsize Cars
+780,Porsche,Taycan 4S Cross Turismo,Automatic (A2),82,77,80,950,Midsize Cars
+781,Porsche,Taycan 4S Perf Battery Plus,Automatic (A2),89,85,87,850,Compact Cars
+782,Porsche,Taycan 4S Performance Battery,Automatic (A2),90,85,88,850,Compact Cars
+783,Porsche,Taycan Turbo,Automatic (A2),88,83,86,900,Compact Cars
+784,Porsche,Taycan Turbo 21in Aero-Design wheel (285/35),Automatic (A2),94,92,93,800,Compact Cars
+785,Porsche,Taycan Turbo Cross Turismo,Automatic (A2),80,76,78,950,Midsize Cars
+786,Porsche,Taycan Turbo GT,Automatic (A2),86,78,82,900,Compact Cars
+787,Porsche,Taycan Turbo GT with Weissach Package,Automatic (A2),85,76,81,950,Compact Cars
+788,Porsche,Taycan Turbo S,Automatic (A2),80,78,79,950,Compact Cars
+789,Porsche,Taycan Turbo S 21in Aero-Design wheel (285/35),Automatic (A2),90,90,90,850,Compact Cars
+790,Porsche,Taycan Turbo S Cross Turismo,Automatic (A2),79,75,77,1000,Midsize Cars
+791,Rivian,R1S All-Terrain Dual Large (20in),Automatic (A1),82,70,76,1000,Standard Sport Utility Vehicle 4WD
+792,Rivian,R1S All-Terrain Performance Dual Large (20in),Automatic (A1),82,70,76,1000,Standard Sport Utility Vehicle 4WD
+793,Rivian,R1S All-Terrain Tri Max (20in),Automatic (A1),72,63,68,1100,Standard Sport Utility Vehicle 4WD
+794,Rivian,R1S Dual Large (20in),Automatic (A1),85,72,79,950,Standard Sport Utility Vehicle 4WD
+795,Rivian,R1S Dual Large (22in),Automatic (A1),94,77,85,900,Standard Sport Utility Vehicle 4WD
+796,Rivian,R1S Dual Large Plus (20in),Automatic (A1),85,72,78,950,Standard Sport Utility Vehicle 4WD
+797,Rivian,R1S Performance Dual Large (20in),Automatic (A1),85,72,79,950,Standard Sport Utility Vehicle 4WD
+798,Rivian,R1S Performance Dual Large (22in),Automatic (A1),94,77,85,900,Standard Sport Utility Vehicle 4WD
+799,Rivian,R1S Performance Dual Large Plus (20in),Automatic (A1),85,72,78,950,Standard Sport Utility Vehicle 4WD
+800,Rivian,R1S Tri Max (22in),Automatic (A1),81,70,76,1000,Standard Sport Utility Vehicle 4WD
+801,Rivian,R1T All-Terrain Dual Large (20in),Automatic (A1),82,70,76,1000,Standard Pickup Trucks 4WD
+802,Rivian,R1T All-Terrain Performance Dual Large (20in),Automatic (A1),82,70,76,1000,Standard Pickup Trucks 4WD
+803,Rivian,R1T All-Terrain Tri Max (20in),Automatic (A1),72,63,68,1100,Standard Pickup Trucks 4WD
+804,Rivian,R1T Dual Large (20in),Automatic (A1),85,72,79,950,Standard Pickup Trucks 4WD
+805,Rivian,R1T Dual Large (22in),Automatic (A1),94,77,85,900,Standard Pickup Trucks 4WD
+806,Rivian,R1T Dual Large Plus (20in),Automatic (A1),85,72,78,950,Standard Pickup Trucks 4WD
+807,Rivian,R1T Performance Dual Large (20in),Automatic (A1),85,72,79,950,Standard Pickup Trucks 4WD
+808,Rivian,R1T Performance Dual Large (22in),Automatic (A1),94,77,85,900,Standard Pickup Trucks 4WD
+809,Rivian,R1T Performance Dual Large Plus (20in),Automatic (A1),85,72,78,950,Standard Pickup Trucks 4WD
+810,Rivian,R1T Tri Max (22in),Automatic (A1),81,70,76,1000,Standard Pickup Trucks 4WD
+811,Subaru,Solterra AWD,Automatic (A1),114,94,104,700,Small Sport Utility Vehicle 4WD
+812,Subaru,Solterra Limited/Touring AWD,Automatic (A1),111,93,102,750,Small Sport Utility Vehicle 4WD
+813,Tesla,Model 3 Long Range AWD,Automatic (A1),133,122,128,600,Midsize Cars
+814,Tesla,Model 3 Long Range RWD,Automatic (A1),145,128,137,550,Midsize Cars
+815,Tesla,Model S Plaid (19in wheels),Automatic (A1),108,99,104,750,Large Cars
+816,Tesla,Model S Plaid (21in wheels),Automatic (A1),97,89,93,800,Large Cars
+817,Tesla,Model X Plaid (20in wheels),Automatic (A1),98,89,94,800,Standard Sport Utility Vehicle 4WD
+818,Tesla,Model X Plaid (22in wheels),Automatic (A1),92,84,88,850,Standard Sport Utility Vehicle 4WD
+819,Tesla,Model Y Long Range AWD,Automatic (A1),123,111,117,650,Small Sport Utility Vehicle 4WD
+820,Tesla,Model Y Long Range RWD,Automatic (A1),134,117,125,600,Small Sport Utility Vehicle 2WD
+821,Tesla,Model Y Performance AWD,Automatic (A1),110,97,104,750,Small Sport Utility Vehicle 4WD
+822,Volkswagen,ID.4 AWD Pro,Automatic (A1),108,96,102,750,Small Sport Utility Vehicle 4WD
+823,Volkswagen,ID.4 AWD Pro S,Automatic (A1),108,96,102,750,Small Sport Utility Vehicle 4WD
+824,Volvo,EX30 Twin Performance (19 Inch Wheels),Automatic (A1),116,100,109,700,Small Sport Utility Vehicle 4WD
+825,Volvo,EX30 Twin Performance (20 Inch Wheels),Automatic (A1),118,99,109,700,Small Sport Utility Vehicle 4WD
+826,Volvo,EX90 Twin Motor (20 and 22 Inch Wheels),Automatic (A1),83,78,81,950,Standard Sport Utility Vehicle 4WD
+827,Volvo,EX90 Twin Motor (21 Inch Wheels),Automatic (A1),86,82,84,900,Standard Sport Utility Vehicle 4WD
+828,Volvo,EX90 Twin Motor Performance (21 Inch Wheels),Automatic (A1),86,82,84,900,Standard Sport Utility Vehicle 4WD
+829,Volvo,EX90 Twin Motor Performance (20 and 22 Inch Wheels),Automatic (A1),83,78,81,950,Standard Sport Utility Vehicle 4WD
+830,Aston Martin,Vanquish,Automatic 8-spd,13,21,16,3750,Two Seaters
+831,Mazda,MX-5,Manual 6-spd,26,34,29,2050,Two Seaters
+832,Mazda,MX-5,Automatic (S6),26,35,29,2050,Two Seaters
+833,Mercedes-Benz,AMG GT 63 PRO 4matic Plus (coupe),Automatic 9-spd,12,19,14,4250,Two Seaters
+834,Nissan,Z,Manual 6-spd,18,24,20,3000,Two Seaters
+835,Nissan,Z,Automatic (S9),19,28,22,2700,Two Seaters
+836,Nissan,Z NISMO,Automatic (S9),17,24,19,3150,Two Seaters
+837,Porsche,718 Boxster,Manual 6-spd,20,25,22,2700,Two Seaters
+838,Porsche,718 Boxster,Automatic (AM-S7),21,27,24,2500,Two Seaters
+839,Porsche,718 Cayman,Manual 6-spd,20,25,22,2700,Two Seaters
+840,Porsche,718 Cayman,Automatic (AM-S7),21,27,24,2500,Two Seaters
+841,Porsche,718 Boxster S,Manual 6-spd,19,24,21,2850,Two Seaters
+842,Porsche,718 Boxster S,Automatic (AM-S7),19,25,22,2700,Two Seaters
+843,Porsche,718 Cayman S,Manual 6-spd,19,24,21,2850,Two Seaters
+844,Porsche,718 Cayman S,Automatic (AM-S7),19,25,22,2700,Two Seaters
+845,Porsche,718 GT4 RS,Automatic (AM-S7),15,19,16,3750,Two Seaters
+846,Lexus,LC 500 Convertible,Automatic (S10),15,25,18,3300,Minicompact Cars
+847,MINI,Cooper Convertible,Automatic (AM-S7),27,37,30,2000,Minicompact Cars
+848,MINI,Cooper S Convertible,Automatic (AM-S7),26,36,30,2000,Minicompact Cars
+849,MINI,JCW Convertible,Automatic (AM-S7),26,35,30,2000,Minicompact Cars
+850,Toyota,GR 86,Manual 6-spd,20,26,22,2700,Minicompact Cars
+851,Toyota,GR 86,Automatic (S6),21,30,24,2500,Minicompact Cars
+852,Ford,Mustang Dark Horse,Automatic (S10),14,22,17,2650,Subcompact Cars
+853,Ford,Mustang Dark Horse,Manual 6-spd,14,22,17,2650,Subcompact Cars
+854,Ford,Mustang,Automatic (S10),16,24,19,2400,Subcompact Cars
+855,Ford,Mustang,Automatic 10-spd,22,33,26,1750,Subcompact Cars
+856,Ford,Mustang,Manual 6-spd,15,23,18,2500,Subcompact Cars
+857,Ford,Mustang GTD,Automatic (AM-S8),10,17,12,3800,Subcompact Cars
+858,Lexus,LC 500,Automatic (S10),16,24,18,3300,Subcompact Cars
+859,Lexus,LC 500h,Automatic (AV-S10),26,33,29,2050,Subcompact Cars
+860,Lexus,RC 300 AWD,Automatic (S6),19,26,22,2700,Subcompact Cars
+861,Lexus,RC 350,Automatic (S8),20,28,23,2600,Subcompact Cars
+862,Lexus,RC 350 AWD,Automatic (S6),19,26,22,2700,Subcompact Cars
+863,Lexus,RC 300,Automatic (S8),21,31,25,2400,Subcompact Cars
+864,Lexus,RC F,Automatic (S8),16,24,19,3150,Subcompact Cars
+865,Maserati,Granturismo Trofeo,Automatic 8-spd,18,27,21,2850,Subcompact Cars
+866,Maserati,Granturismo Modena,Automatic 8-spd,18,27,21,2850,Subcompact Cars
+867,Maserati,Grancabrio Trofeo,Automatic 8-spd,17,26,20,3000,Subcompact Cars
+868,Maserati,Grancabrio Modena,Automatic 8-spd,17,26,20,3000,Subcompact Cars
+869,MINI,JCW Hardtop 2 Door,Automatic (AM-S7),27,37,30,2000,Subcompact Cars
+870,BMW,228 xDrive Gran Coupe,Automatic (AM-S7),26,38,30,2000,Compact Cars
+871,BMW,M235 xDrive Gran Coupe,Automatic (AM-S7),24,33,27,2200,Compact Cars
+872,Lexus,IS 300 AWD,Automatic (S6),19,26,22,2700,Compact Cars
+873,Lexus,IS 350,Automatic (S8),20,28,23,2600,Compact Cars
+874,Lexus,IS 350 AWD,Automatic (S6),19,26,22,2700,Compact Cars
+875,Lexus,IS 500,Automatic (S8),17,25,20,3000,Compact Cars
+876,Lexus,IS 300,Automatic (S8),21,31,25,2400,Compact Cars
+877,Mercedes-Benz,AMG GT 63 4matic Plus,Automatic 9-spd,15,21,17,3500,Compact Cars
+878,MINI,Cooper Hardtop 4 door,Automatic (AM-S7),28,39,32,1850,Compact Cars
+879,Volkswagen,Golf R,Automatic (AM-S7),22,31,25,2400,Compact Cars
+880,Volkswagen,GTI,Automatic (AM-S7),24,32,27,1700,Compact Cars
+881,Kia,K4,Automatic (S8),26,36,29,1550,Midsize Cars
+882,Lexus,LS 500h AWD,Automatic (AV-S10),22,29,25,2400,Midsize Cars
+883,Lexus,LS 500,Automatic (S10),18,29,22,2700,Midsize Cars
+884,Lexus,LS 500 AWD,Automatic (S10),17,27,21,2850,Midsize Cars
+885,Subaru,WRX,Manual 6-spd,19,26,22,2700,Midsize Cars
+886,Subaru,WRX,Automatic (AV-S8),18,25,21,2850,Midsize Cars
+887,Toyota,Prius AWD,Automatic (variable gear ratios),53,54,54,850,Midsize Cars
+888,Toyota,Prius AWD XLE/LTD,Automatic (variable gear ratios),49,50,49,900,Midsize Cars
+889,Toyota,Prius XLE/LTD,Automatic (variable gear ratios),52,52,52,850,Midsize Cars
+890,Toyota,Prius,Automatic (variable gear ratios),57,56,57,800,Midsize Cars
+891,Rolls-Royce,Phantom,Automatic (S8),12,19,14,4250,Large Cars
+892,Rolls-Royce,Phantom Extended,Automatic (S8),12,19,14,4250,Large Cars
+893,Rolls-Royce,Ghost,Automatic (S8),12,19,14,4250,Large Cars
+894,Rolls-Royce,Ghost Extended,Automatic (S8),12,19,14,4250,Large Cars
+895,Rolls-Royce,Ghost Black Badge,Automatic (S8),12,19,14,4250,Large Cars
+896,Mercedes-Benz,AMG GT 43 4matic Plus,Automatic 9-spd,19,24,21,2850,Small Station Wagons
+897,Mercedes-Benz,AMG GT 53 4matic Plus,Automatic 9-spd,19,24,21,2850,Small Station Wagons
+898,Ford,Maverick HEV FWD,Automatic (variable gear ratios),42,35,38,1200,Small Pickup Trucks 2WD
+899,Toyota,Tacoma SR5/Sport/PreRunner 2WD,Automatic (S8),20,24,22,2050,Small Pickup Trucks 2WD
+900,Toyota,Tacoma 2WD,Automatic (S8),20,26,23,1950,Small Pickup Trucks 2WD
+901,Ford,Maverick HEV AWD,Automatic (variable gear ratios),40,34,37,1200,Small Pickup Trucks 4WD
+902,Ford,Maverick AWD,Automatic 8-spd,22,30,25,1800,Small Pickup Trucks 4WD
+903,Ford,Maverick Lobo AWD,Automatic (S8),21,30,24,1900,Small Pickup Trucks 4WD
+904,Ford,Maverick Tremor AWD,Automatic (S8),21,27,23,1950,Small Pickup Trucks 4WD
+905,Toyota,Tacoma 4WD MT,Manual 6-spd,18,23,20,2250,Small Pickup Trucks 4WD
+906,Toyota,Tacoma SR5/Sport/Off-Road/Limited 4WD,Automatic (S8),19,23,21,2150,Small Pickup Trucks 4WD
+907,Toyota,Tacoma 4WD,Automatic (S8),19,24,21,2150,Small Pickup Trucks 4WD
+908,Chevrolet,Colorado 2WD,Automatic 8-spd,19,23,20,2250,Standard Pickup Trucks 2WD
+909,Ford,Ranger 2WD,Automatic (S10),21,26,23,1950,Standard Pickup Trucks 2WD
+910,Ford,F150 Pickup 2WD,Automatic (S10),17,25,20,2250,Standard Pickup Trucks 2WD
+911,GMC,Canyon 2WD,Automatic 8-spd,19,23,20,2250,Standard Pickup Trucks 2WD
+912,Chevrolet,Colorado 4WD,Automatic 8-spd,17,21,19,2400,Standard Pickup Trucks 4WD
+913,Chevrolet,Colorado Mud Terrain Tires 4WD,Automatic 8-spd,17,20,18,2500,Standard Pickup Trucks 4WD
+914,Chevrolet,Colorado ZR2 4WD,Automatic 8-spd,17,17,17,2650,Standard Pickup Trucks 4WD
+915,Chevrolet,Colorado ZR2 Bison 4WD,Automatic 8-spd,16,16,16,2850,Standard Pickup Trucks 4WD
+916,Ford,Ranger RAPTOR 4WD,Automatic (S10),16,18,17,2650,Standard Pickup Trucks 4WD
+917,Ford,F150 Pickup Tremor 4WD,Automatic (S10),16,21,18,2500,Standard Pickup Trucks 4WD
+918,Ford,F150 Pickup 4WD,Automatic (S10),16,24,19,2400,Standard Pickup Trucks 4WD
+919,Ford,F150 Pickup 4WD HEV,Automatic (S10),22,24,23,1950,Standard Pickup Trucks 4WD
+920,Ford,F150 RAPTOR 4WD,Automatic (S10),14,18,16,2850,Standard Pickup Trucks 4WD
+921,GMC,Canyon 4WD,Automatic 8-spd,17,21,19,2400,Standard Pickup Trucks 4WD
+922,GMC,Canyon AT4X 4WD,Automatic 8-spd,17,17,17,2650,Standard Pickup Trucks 4WD
+923,GMC,Canyon AT4X AEV 4WD,Automatic 8-spd,16,16,16,2850,Standard Pickup Trucks 4WD
+924,Toyota,Tacoma Hybrid 4WD,Automatic (S8),22,24,23,1950,Standard Pickup Trucks 4WD
+925,Toyota,Sienna 2WD,Automatic (AV-S6),36,36,36,1250,Minivan - 2WD
+926,Toyota,Sienna AWD,Automatic (AV-S6),34,36,35,1300,Minivan - 4WD
+927,Lexus,RX 350,Automatic (S8),22,29,25,2400,Small Sport Utility Vehicle 2WD
+928,Mitsubishi,Outlander 2WD,Automatic (AV-S8),24,31,27,1700,Small Sport Utility Vehicle 2WD
+929,Mitsubishi,Eclipse Cross 2WD,Automatic (AV-S8),25,28,26,1750,Small Sport Utility Vehicle 2WD
+930,Nissan,Murano FWD,Automatic (S9),21,27,23,1950,Small Sport Utility Vehicle 2WD
+931,Toyota,RAV4,Automatic (S8),27,35,30,1500,Small Sport Utility Vehicle 2WD
+932,Toyota,Corolla Cross,Automatic (AV-S10),31,33,32,1400,Small Sport Utility Vehicle 2WD
+933,Toyota,Highlander,Automatic (S8),22,29,25,1800,Small Sport Utility Vehicle 2WD
+934,Volkswagen,Taos,Automatic (S8),28,36,31,1450,Small Sport Utility Vehicle 2WD
+935,Alfa Romeo,Tonale AWD,Automatic 9-spd,21,29,24,1900,Small Sport Utility Vehicle 4WD
+936,Ford,Bronco Sport 4WD,Automatic 8-spd,25,30,27,1700,Small Sport Utility Vehicle 4WD
+937,Ford,Bronco Sport 4WD,Automatic (S8),21,27,23,1950,Small Sport Utility Vehicle 4WD
+938,Lexus,RX 350h AWD,Automatic (AV-S6),37,34,36,1650,Small Sport Utility Vehicle 4WD
+939,Lexus,RX 350 AWD,Automatic (S8),21,28,24,2500,Small Sport Utility Vehicle 4WD
+940,Lexus,RX 500h AWD,Automatic (S6),27,28,27,2200,Small Sport Utility Vehicle 4WD
+941,Maserati,Grecale Trofeo,Automatic 8-spd,18,25,20,3000,Small Sport Utility Vehicle 4WD
+942,Mazda,CX-50 4WD,Automatic (variable gear ratios),39,37,38,1200,Small Sport Utility Vehicle 4WD
+943,Mitsubishi,Outlander 4WD,Automatic (AV-S8),24,30,26,1750,Small Sport Utility Vehicle 4WD
+944,Mitsubishi,Outlander Sport 4WD,Automatic (AV-S6),23,29,26,1750,Small Sport Utility Vehicle 4WD
+945,Mitsubishi,Eclipse Cross 4WD,Automatic (AV-S8),25,26,25,1800,Small Sport Utility Vehicle 4WD
+946,Mitsubishi,Eclipse Cross ES 4WD,Automatic (AV-S8),25,28,26,1750,Small Sport Utility Vehicle 4WD
+947,Nissan,Murano AWD,Automatic (S9),21,27,23,1950,Small Sport Utility Vehicle 4WD
+948,Subaru,Forester Wilderness AWD,Automatic (AV-S8),25,28,26,1750,Small Sport Utility Vehicle 4WD
+949,Subaru,Forester Hybrid AWD,Automatic (AV-S6),35,34,35,1300,Small Sport Utility Vehicle 4WD
+950,Toyota,RAV4 AWD,Automatic (S8),27,33,29,1550,Small Sport Utility Vehicle 4WD
+951,Toyota,RAV4 AWD LE,Automatic (S8),27,34,30,1500,Small Sport Utility Vehicle 4WD
+952,Toyota,RAV4 Hybrid AWD Woodland Edition,Automatic (AV-S6),38,35,37,1200,Small Sport Utility Vehicle 4WD
+953,Toyota,RAV4 Hybrid AWD,Automatic (AV-S6),41,38,39,1150,Small Sport Utility Vehicle 4WD
+954,Toyota,Corolla Cross AWD,Automatic (AV-S10),29,31,30,1500,Small Sport Utility Vehicle 4WD
+955,Toyota,Corolla Cross Hybrid AWD,Automatic (AV-S6),45,38,42,1100,Small Sport Utility Vehicle 4WD
+956,Toyota,Highlander AWD,Automatic (S8),21,28,24,1900,Small Sport Utility Vehicle 4WD
+957,Volkswagen,Taos 4motion,Automatic (S8),25,33,28,1600,Small Sport Utility Vehicle 4WD
+958,Ford,Expedition 2WD,Automatic (S10),16,24,19,2400,Standard Sport Utility Vehicle 2WD
+959,Lexus,TX 350,Automatic (S8),21,27,23,2600,Standard Sport Utility Vehicle 2WD
+960,Nissan,Armada 2WD,Automatic (S9),16,20,18,3300,Standard Sport Utility Vehicle 2WD
+961,Toyota,Grand Highlander Hybrid,Automatic (AV-S6),37,34,36,1250,Standard Sport Utility Vehicle 2WD
+962,Toyota,Grand Highlander LE/XLE,Automatic (S8),21,28,24,1900,Standard Sport Utility Vehicle 2WD
+963,Toyota,Grand Highlander Limited,Automatic (S8),21,28,24,1900,Standard Sport Utility Vehicle 2WD
+964,Toyota,4Runner 2WD,Automatic (S8),20,26,22,2050,Standard Sport Utility Vehicle 2WD
+965,Ford,Expedition 4WD,Automatic (S10),15,22,18,2500,Standard Sport Utility Vehicle 4WD
+966,Ford,Bronco Raptor 4WD,Automatic (S10),15,16,15,3000,Standard Sport Utility Vehicle 4WD
+967,Ford,Bronco Outer Banks 4WD,Automatic (S10),19,21,20,2250,Standard Sport Utility Vehicle 4WD
+968,Lexus,TX 500h AWD,Automatic (S6),27,28,27,2200,Standard Sport Utility Vehicle 4WD
+969,Lexus,TX 350 AWD,Automatic (S8),20,26,23,2600,Standard Sport Utility Vehicle 4WD
+970,Lexus,GX 550,Automatic (S10),15,21,17,3500,Standard Sport Utility Vehicle 4WD
+971,Lexus,LX 600,Automatic (S10),17,22,19,3150,Standard Sport Utility Vehicle 4WD
+972,Lexus,LX 700h,Automatic (S10),19,22,20,3000,Standard Sport Utility Vehicle 4WD
+973,Lincoln,Navigator 4WD,Automatic (S10),15,22,17,2650,Standard Sport Utility Vehicle 4WD
+974,Nissan,Armada 4WD,Automatic (S9),16,19,17,3500,Standard Sport Utility Vehicle 4WD
+975,Nissan,Armada 4WD PRO-4X,Automatic (S9),15,18,16,3750,Standard Sport Utility Vehicle 4WD
+976,Porsche,Cayenne S,Automatic (S8),16,21,18,3300,Standard Sport Utility Vehicle 4WD
+977,Porsche,Cayenne S Coupe,Automatic (S8),16,21,18,3300,Standard Sport Utility Vehicle 4WD
+978,Toyota,Grand Highlander Hybrid AWD,Automatic (AV-S6),36,32,34,1350,Standard Sport Utility Vehicle 4WD
+979,Toyota,Grand Highlander Hybrid AWD,Automatic (S6),26,27,27,1700,Standard Sport Utility Vehicle 4WD
+980,Toyota,Grand Highlander AWD LE/XLE,Automatic (S8),21,27,23,1950,Standard Sport Utility Vehicle 4WD
+981,Toyota,Grand Highlander AWD Limited/Platinum,Automatic (S8),20,26,22,2050,Standard Sport Utility Vehicle 4WD
+982,Toyota,4Runner 4WD,Automatic (S8),19,25,21,2150,Standard Sport Utility Vehicle 4WD
+983,Toyota,Land Cruiser,Automatic (S8),22,25,23,2600,Standard Sport Utility Vehicle 4WD
+984,Toyota,Highlander Hybrid AWD LTD/PLAT,Automatic (AV-S6),35,34,35,1300,Standard Sport Utility Vehicle 4WD
+985,Toyota,Highlander Hybrid AWD,Automatic (AV-S6),35,35,35,1300,Standard Sport Utility Vehicle 4WD
+986,Audi,RS e-tron GT Performance,Automatic (A1),85,82,84,900,Subcompact Cars
+987,Dodge,Charger Daytona R/T AWD 255/45R20,Automatic (A1),104,91,98,800,Large Cars
+988,Dodge,Charger Daytona Scat Pack AWD 325/35ZR20 Rear A/S,Automatic (A1),82,73,78,1000,Large Cars
+989,Tesla,Model 3 Performance AWD,Automatic (A1),113,104,109,700,Midsize Cars
+990,Toyota,bZ4X LIMITED,Automatic (A1),121,102,112,700,Small Sport Utility Vehicle 2WD
+991,Bentley,Continental GT,Automatic (AM-S8),17,22,19,3150,Subcompact Cars
+992,Bentley,Continental GT Speed,Automatic (AM-S8),17,22,19,3150,Subcompact Cars
+993,Bentley,Continental GTC,Automatic (AM-S8),17,22,19,3150,Minicompact Cars
+994,Bentley,Continental GTC Speed,Automatic (AM-S8),17,22,19,3150,Minicompact Cars
+995,Bentley,Flying Spur,Automatic (AM-S8),17,22,19,3150,Midsize Cars
+996,Bentley,Flying Spur Speed,Automatic (AM-S8),17,22,19,3150,Midsize Cars
+997,Lamborghini,Urus SE,Automatic (S8),19,21,20,3000,Standard Sport Utility Vehicle 4WD
+998,BMW,550e xDrive Sedan,Automatic (S8),23,26,24,2500,Midsize Cars
+999,BMW,M5 Sedan,Automatic (S8),12,17,14,4250,Midsize Cars
+1000,BMW,M5 Touring,Automatic (S8),11,17,13,4600,Midsize Station Wagons
+1001,BMW,750e xDrive Sedan,Automatic (S8),24,27,25,2400,Large Cars
+1002,BMW,X5 xDrive50e,Automatic (S8),22,23,22,2700,Standard Sport Utility Vehicle 4WD
+1003,BMW,XM Label,Automatic (S8),12,17,14,4250,Standard Sport Utility Vehicle 4WD
+1004,Hyundai,Tucson Plug-in Hybrid,Automatic (AM-S6),35,35,35,1300,Small Sport Utility Vehicle 4WD
+1005,Kia,Sorento Plug-in Hybrid,Automatic (AM-S6),33,34,33,1350,Small Sport Utility Vehicle 4WD
+1006,Lexus,TX 550h Plus AWD,Automatic (AV-S6),29,28,29,2050,Standard Sport Utility Vehicle 4WD
+1007,Toyota,Prius PHEV,Automatic (variable gear ratios),50,47,48,950,Midsize Cars
+1008,Toyota,Prius PHEV SE,Automatic (variable gear ratios),53,51,52,850,Midsize Cars
+1009,Mercedes-Benz,AMG GT 63 S E Performance (coupe),Automatic 9-spd,16,22,19,3150,Two Seaters
+1010,Mercedes-Benz,AMG SL63 S E Performance,Automatic 9-spd,16,22,18,3300,Minicompact Cars
+1011,Mercedes-Benz,AMG C63 S E Performance,Automatic 9-spd,19,22,20,3000,Subcompact Cars
+1012,Mercedes-Benz,AMG E53 Hybrid 4matic Plus,Automatic 9-spd,21,26,23,2600,Midsize Cars
+1013,Mercedes-Benz,AMG S63 E Performance,Automatic 9-spd,15,23,18,3300,Midsize Cars
+1014,Mercedes-Benz,S580e 4matic,Automatic 9-spd,20,29,23,2600,Large Cars
+1015,Mercedes-Benz,AMG GLC63 S E Performance,Automatic 9-spd,19,21,20,3000,Small Station Wagons
+1016,Porsche,Cayenne e-Hybrid,Automatic (S8),21,23,22,2700,Standard Sport Utility Vehicle 4WD
+1017,Porsche,Cayenne e-Hybrid Coupe,Automatic (S8),21,23,22,2700,Standard Sport Utility Vehicle 4WD
+1018,Porsche,Cayenne S E-Hybrid,Automatic (S8),21,23,22,2700,Standard Sport Utility Vehicle 4WD
+1019,Porsche,Cayenne S E-Hybrid Coupe,Automatic (S8),21,23,22,2700,Standard Sport Utility Vehicle 4WD
+1020,Porsche,Cayenne Turbo E-Hybrid,Automatic (S8),21,23,22,2700,Standard Sport Utility Vehicle 4WD
+1021,Porsche,Cayenne Turbo E-Hybrid Coupe,Automatic (S8),21,23,22,2700,Standard Sport Utility Vehicle 4WD
+1022,Volvo,S90 T8 AWD,Automatic (S8),28,31,29,2050,Midsize Cars
+1023,Chevrolet,Corvette ZR1,Automatic (S8),12,18,14,4250,Two Seaters
+1024,Porsche,718 Spyder RS,Automatic (AM-S7),14,19,16,3750,Two Seaters
+1025,Porsche,911 Carrera T,Manual 6-spd,17,25,20,3000,Minicompact Cars
+1026,Porsche,911 Carrera T Cabriolet,Manual 6-spd,17,25,19,3150,Minicompact Cars
+1027,Porsche,911 Carrera GTS Cabriolet,Automatic (AM-S8),17,23,19,3150,Minicompact Cars
+1028,Porsche,911 Carrera 4 GTS,Automatic (AM-S8),17,23,19,3150,Minicompact Cars
+1029,Porsche,911 Carrera 4 GTS Cabriolet,Automatic (AM-S8),17,23,19,3150,Minicompact Cars
+1030,Porsche,911 Targa 4 GTS,Automatic (AM-S8),17,23,19,3150,Minicompact Cars
+1031,Audi,A5 quattro,Automatic (AM-S7),22,31,26,2300,Midsize Cars
+1032,Audi,S5,Automatic (AM-S7),19,28,22,2700,Midsize Cars
+1033,Nissan,Kicks Play,Automatic (variable gear ratios),31,36,33,1350,Midsize Cars
+1034,Porsche,Panamera GTS,Automatic (AM-S8),16,24,18,3300,Large Cars
+1035,Acura,ADX AWD,Automatic (AV-S7),25,30,27,2200,Small Station Wagons
+1036,Acura,ADX FWD,Automatic (AV-S7),26,31,28,2150,Small Station Wagons
+1037,Ford,Ranger 4WD,Automatic (S10),19,26,22,2050,Standard Pickup Trucks 4WD
+1038,Volkswagen,Tiguan,Automatic (S8),25,32,28,1600,Small Sport Utility Vehicle 2WD
+1039,Volkswagen,Tiguan S,Automatic (S8),26,34,29,1550,Small Sport Utility Vehicle 2WD
+1040,Audi,SQ5,Automatic (AM-S7),19,26,22,2700,Small Sport Utility Vehicle 4WD
+1041,Audi,SQ5 Sportback,Automatic (AM-S7),19,26,22,2700,Small Sport Utility Vehicle 4WD
+1042,Audi,Q5 TFSI quattro,Automatic (AM-S7),22,30,25,2400,Small Sport Utility Vehicle 4WD
+1043,Audi,Q5 Sportback TFSI quattro,Automatic (AM-S7),22,30,25,2400,Small Sport Utility Vehicle 4WD
+1044,Ford,Bronco 4WD,Automatic (S10),18,22,20,2250,Small Sport Utility Vehicle 4WD
+1045,Ford,Bronco 4WD,Manual 7-spd,18,21,19,2400,Small Sport Utility Vehicle 4WD
+1046,Ford,Bronco Badlands 4WD,Automatic (S10),17,19,18,2500,Small Sport Utility Vehicle 4WD
+1047,Ford,Bronco Sport Sasquatch 4WD,Automatic 8-spd,23,26,24,1900,Small Sport Utility Vehicle 4WD
+1048,Porsche,Macan GTS,Automatic (AM-S7),17,22,19,3150,Small Sport Utility Vehicle 4WD
+1049,Volkswagen,Tiguan 4motion,Automatic (S8),22,30,25,1800,Small Sport Utility Vehicle 4WD
+1050,Toyota,Mirai XLE,Automatic (variable gear ratios),76,71,74,0,Compact Cars
+1051,Hyundai,Nexo,Automatic (A1),59,54,57,0,Small Sport Utility Vehicle 2WD
+1052,Hyundai,Nexo Blue,Automatic (A1),65,58,61,0,Small Sport Utility Vehicle 2WD
+1053,Cadillac,CELESTIQ,Automatic (A1),84,77,81,950,Small Station Wagons
+1054,Chevrolet,Blazer EV AWD SS,Automatic (A1),92,77,85,900,Small Sport Utility Vehicle 4WD
+1055,Chevrolet,Blazer EV FWD,Automatic (A1),114,95,104,750,Small Sport Utility Vehicle 2WD
+1056,Chevrolet,Blazer EV FWD 22 inch tire,Automatic (A1),103,86,95,800,Small Sport Utility Vehicle 2WD
+1057,Chevrolet,Silverado EV 2WT,Automatic (A1),73,60,66,1150,Standard Pickup Trucks 4WD
+1058,Dodge,Charger Daytona R/T AWD 245/55ZR18,Automatic (A1),92,81,87,800,Large Cars
+1059,Dodge,Charger Daytona R/T AWD 275/40R20,Automatic (A1),90,79,85,800,Large Cars
+1060,Dodge,Charger Daytona R/T AWD 305/35ZR20,Automatic (A1),94,82,88,800,Large Cars
+1061,Dodge,Charger Daytona Scat Pack AWD 305/35ZR20,Automatic (A1),94,82,88,850,Large Cars
+1062,Dodge,Charger Daytona Scat Pack AWD 325/35ZR20 Rear,Automatic (A1),74,66,70,950,Large Cars
+1063,Ford,F-150 Lightning 4WD ER2,Automatic (A1),79,65,72,1050,Standard Pickup Trucks 4WD
+1064,Ford,Mustang Mach-E AWD,Automatic (A1),104,96,100,750,Small Sport Utility Vehicle 4WD
+1065,Ford,Mustang Mach-E AWD Extended,Automatic (A1),110,98,104,750,Small Sport Utility Vehicle 4WD
+1066,Ford,Mustang Mach-E GT,Automatic (A1),95,85,90,850,Small Sport Utility Vehicle 4WD
+1067,Ford,Mustang Mach-E Rally,Automatic (A1),90,81,86,900,Small Sport Utility Vehicle 4WD
+1068,Ford,Mustang Mach-E RWD,Automatic (A1),111,103,107,700,Small Sport Utility Vehicle 2WD
+1069,Ford,Mustang Mach-E RWD Extended,Automatic (A1),115,104,110,700,Small Sport Utility Vehicle 2WD
+1070,Vinfast,VF 6 Plus,Automatic (A1),88,82,85,900,Special Purpose Vehicle 2WD
+1071,Vinfast,VF 7 Plus,Automatic (A1),80,71,76,1000,Special Purpose Vehicle 4WD
+1072,Vinfast,VF 8 Eco,Automatic (A1),77,69,73,1050,Special Purpose Vehicle 4WD
+1073,Vinfast,VF 8 Plus,Automatic (A1),73,80,76,1000,Special Purpose Vehicle 4WD
+1074,Vinfast,VF 9 Plus,Automatic (A1),70,65,68,1100,Special Purpose Vehicle 4WD
+1075,Honda,Prologue AWD Touring,Automatic (A1),108,90,99,750,Standard Sport Utility Vehicle 4WD
+1076,Honda,Prologue AWD Elite,Automatic (A1),104,87,95,800,Standard Sport Utility Vehicle 4WD
+1077,Honda,Prologue FWD,Automatic (A1),113,94,104,750,Standard Sport Utility Vehicle 2WD
+1078,Hyundai,Ioniq 5 Robo taxi,Automatic (A1),73,69,71,1050,Small Sport Utility Vehicle 2WD
+1079,Jeep,Wagoneer S AWD (Falken tire),Automatic (A1),100,85,93,800,Standard Sport Utility Vehicle 4WD
+1080,Kia,EV6 AWD GT,Automatic (A1),87,79,83,900,Small Sport Utility Vehicle 4WD
+1081,Kia,EV6 Long Range AWD (19 inch Wheels),Automatic (A1),117,95,106,700,Small Sport Utility Vehicle 4WD
+1082,Kia,EV6 Long Range AWD (20 inch Wheels),Automatic (A1),106,89,97,800,Small Sport Utility Vehicle 4WD
+1083,Kia,EV6 Long Range RWD,Automatic (A1),128,101,114,650,Small Sport Utility Vehicle 2WD
+1084,Kia,EV6 Standard Range RWD,Automatic (A1),128,103,115,650,Small Sport Utility Vehicle 2WD
+1085,Lexus,RZ 300e (18 inch wheels),Automatic (A1),137,112,125,600,Small Sport Utility Vehicle 2WD
+1086,Lexus,RZ 300e (20 inch wheels),Automatic (A1),114,96,105,700,Small Sport Utility Vehicle 2WD
+1087,Lexus,RZ 450e AWD (18 inch wheels),Automatic (A1),115,98,107,700,Small Sport Utility Vehicle 4WD
+1088,Lexus,RZ 450e AWD (20 inch wheels),Automatic (A1),102,87,95,800,Small Sport Utility Vehicle 4WD
+1089,Lucid,Gravity GT w/20F21R wheels (2R),Automatic (A1),113,103,108,700,Standard Sport Utility Vehicle 4WD
+1090,Lucid,Gravity GT w/20F21R wheels (3R),Automatic (A1),108,100,104,750,Standard Sport Utility Vehicle 4WD
+1091,Lucid,Gravity GT w/21F22R wheels (2R),Automatic (A1),102,94,98,750,Standard Sport Utility Vehicle 4WD
+1092,Lucid,Gravity GT w/21F22R wheels (3R),Automatic (A1),96,89,92,800,Standard Sport Utility Vehicle 4WD
+1093,Lucid,Gravity GT w/22F23R wheels (2R),Automatic (A1),102,94,98,750,Standard Sport Utility Vehicle 4WD
+1094,Lucid,Gravity GT w/22F23R wheels (3R),Automatic (A1),96,89,92,800,Standard Sport Utility Vehicle 4WD
+1095,Mercedes-Benz,EQB 250 Plus,Automatic (A1),114,100,107,700,Small Sport Utility Vehicle 2WD
+1096,Mercedes-Benz,EQB 300 4matic,Automatic (A1),89,85,87,850,Small Sport Utility Vehicle 4WD
+1097,Mercedes-Benz,EQB 350 4matic,Automatic (A1),89,85,87,850,Small Sport Utility Vehicle 4WD
+1098,Porsche,Macan Electric,Automatic (A1),108,90,99,750,Small Sport Utility Vehicle 4WD
+1099,Porsche,Taycan 4 Perf Battery Plus,Automatic (A2),89,85,87,850,Compact Cars
+1100,Porsche,Taycan GTS,Automatic (A2),88,85,86,900,Compact Cars
+1101,Porsche,Taycan GTS Sport Turismo,Automatic (A2),84,80,82,900,Compact Cars
+1102,Tesla,Cybertruck AWD,Automatic (A1),85,72,79,950,Standard Pickup Trucks 4WD
+1103,Tesla,Model S,Automatic (A1),132,116,124,600,Large Cars
+1104,Tesla,Model X,Automatic (A1),103,94,98,750,Standard Sport Utility Vehicle 4WD
+1105,Toyota,bZ4X,Automatic (A1),131,107,119,650,Small Sport Utility Vehicle 2WD
+1106,Toyota,bZ4X AWD (18inch Wheels),Automatic (A1),114,94,104,700,Small Sport Utility Vehicle 4WD
+1107,Toyota,bZ4X AWD (20inch Wheels),Automatic (A1),112,92,102,700,Small Sport Utility Vehicle 4WD
+1108,Toyota,bZ4X LIMITED AWD,Automatic (A1),112,92,102,700,Small Sport Utility Vehicle 4WD
+1109,Lotus,Emira,Manual 6-spd,16,24,19,2400,Two Seaters
+1110,Lotus,Emira,Automatic (S6),18,26,21,2150,Two Seaters
+1111,Maserati,GT2 Stradale,Automatic (S8),15,25,18,3300,Two Seaters
+1112,Porsche,911 Carrera S,Automatic (AM-S8),17,24,20,3000,Minicompact Cars
+1113,Porsche,911 Carrera S Cabriolet,Automatic (AM-S8),17,24,20,3000,Minicompact Cars
+1114,Porsche,911 Carrera GTS,Automatic (AM-S8),17,24,20,3000,Minicompact Cars
+1115,Audi,RS 3,Automatic (AM-S7),20,29,23,2600,Subcompact Cars
+1116,Maserati,Granturismo,Automatic 8-spd,18,27,21,2850,Subcompact Cars
+1117,Maserati,Grancabrio,Automatic 8-spd,17,26,20,3000,Subcompact Cars
+1118,Ford,F150 RAPTOR R 4WD,Automatic (S10),10,15,12,5000,Standard Pickup Trucks 4WD
+1119,Mercedes-Benz,GLC300,Automatic 9-spd,24,32,27,2200,Small Sport Utility Vehicle 2WD
+1120,Ford,Bronco Sasquatch 4WD,Automatic (S10),17,19,18,2500,Small Sport Utility Vehicle 4WD
+1121,Ford,Bronco Sasquatch 4WD,Manual 7-spd,17,19,18,2500,Small Sport Utility Vehicle 4WD
+1122,Ford,Bronco Badlands 4WD,Manual 7-spd,17,18,17,2650,Small Sport Utility Vehicle 4WD
+1123,Maserati,Grecale,Automatic 8-spd,22,28,24,2500,Small Sport Utility Vehicle 4WD
+1124,Bugatti Rimac,Nevera R,Automatic (A1),50,51,51,1500,Two Seaters
+1125,Jeep,Wagoneer S AWD (Pirelli tire),Automatic (A1),90,76,83,900,Standard Sport Utility Vehicle 4WD
+1126,Tesla,Cybertruck Long Range,Automatic (A1),93,72,82,900,Standard Pickup Trucks 2WD
+1127,Tesla,Cybertruck Long Range (20in Cyber wheels),Automatic (A1),89,67,78,1000,Standard Pickup Trucks 2WD
+1128,Tesla,Model 3 Long Range RWD-I (19in wheels),Automatic (A1),140,123,131,600,Midsize Cars
+1129,Volkswagen,ID.4,Automatic (A1),115,98,107,700,Small Sport Utility Vehicle 2WD
+1130,Volkswagen,ID.4 Pro,Automatic (A1),122,104,113,650,Small Sport Utility Vehicle 2WD
+1131,Volkswagen,ID.4 Pro S,Automatic (A1),122,104,113,650,Small Sport Utility Vehicle 2WD
+1132,Volkswagen,ID.4 S,Automatic (A1),115,98,107,700,Small Sport Utility Vehicle 2WD
+1133,Lexus,RX 450h Plus AWD,Automatic (AV-S6),36,33,35,1700,Small Sport Utility Vehicle 4WD
+1134,Toyota,RAV4 PHEV AWD,Automatic (AV-S6),40,36,38,1200,Small Sport Utility Vehicle 4WD
+1135,Mercedes-Benz,AMG GT 63 S E Performance,Automatic 9-spd,16,19,18,3300,Compact Cars
+1136,Mercedes-Benz,AMG GLC63 S E Performance (coupe),Automatic 9-spd,19,21,20,3000,Small Station Wagons
+1137,Porsche,Panamera 4 e-Hybrid,Automatic (AM-S8),21,24,21,2850,Large Cars
+1138,Porsche,Panamera 4S E-Hybrid,Automatic (AM-S8),20,23,21,2850,Large Cars
